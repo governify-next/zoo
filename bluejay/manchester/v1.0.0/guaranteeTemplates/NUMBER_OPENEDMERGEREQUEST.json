@@ -14,10 +14,10 @@
             "metricName": "COUNT_MERGE_REQUEST_OPENED_MEMBER",
             "metricConfig": {
                 "event": {
-                    "eventId": "EV_GITLAB_MRS_OPENED",
+                    "eventId": "EV_HIST_GQL_GITLAB_OPENED_MERGE_REQUESTS_AUTHORED_BY_MEMBER",
                     "fetcherConfigs": [
                         {
-                            "fetcherId": "FT_GQL_GITLAB_MERGE_REQUESTS",
+                            "fetcherId": "FT_HIST_GQL_GITLAB_MERGE_REQUESTS",
                             "fetcherConfig": null
                         }
                     ],

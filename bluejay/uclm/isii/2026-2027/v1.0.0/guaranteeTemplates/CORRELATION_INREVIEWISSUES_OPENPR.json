@@ -14,10 +14,10 @@
             "metricName": "COUNT_INREVIEW_ISSUES_WITH_ASSOCIATED_OPEN_PR",
             "metricConfig": {
                 "event": {
-                    "eventId": "EV_GITHUB_ISSUES_BY_COLUMN_WITH_ASSOCIATED_PULL_REQUESTS_BY_STATUS",
+                    "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_BY_STATUS_BY_COLUMN_BY_TYPE",
                     "fetcherConfigs": [
                         {
-                            "fetcherId": "FT_GQL_GITHUB_PROJECTV2_ITEMS",
+                            "fetcherId": "FT_SNAP_GQL_GITHUB_PROJECTV2_ITEMS",
                             "fetcherConfig": null
                         }
                     ],
@@ -33,10 +33,10 @@
             "metricName": "COUNT_INREVIEW_ISSUES",
             "metricConfig": {
                 "event": {
-                    "eventId": "EV_GITHUB_ISSUES_BY_COLUMN",
+                    "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_BY_COLUMN_ASSIGNED_TO_MEMBERS_BY_TYPE",
                     "fetcherConfigs": [
                         {
-                            "fetcherId": "FT_GQL_GITHUB_PROJECTV2_ITEMS",
+                            "fetcherId": "FT_SNAP_GQL_GITHUB_PROJECTV2_ITEMS",
                             "fetcherConfig": null
                         }
                     ],

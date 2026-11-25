@@ -14,10 +14,10 @@
             "metricName": "COUNT_MERGED_PR_WITH_POSITIVE_REVIEWS_MEMBER",
             "metricConfig": {
                 "event": {
-                    "eventId": "EV_GITHUB_MERGED_PR_BY_REVIEW_STATE",
+                    "eventId": "EV_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_BY_STATE_MERGED_BY_MEMBER",
                     "fetcherConfigs": [
                         {
-                            "fetcherId": "FT_GQL_GITHUB_PULL_REQUESTS",
+                            "fetcherId": "FT_HIST_GQL_GITHUB_PULL_REQUESTS",
                             "fetcherConfig": null
                         }
                     ],

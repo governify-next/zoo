@@ -14,10 +14,10 @@
             "metricName": "COUNT_CLOSED_ITEMS_MEMBER",
             "metricConfig": {
                 "event": {
-                    "eventId": "EV_GITLAB_ITEMS_CLOSED",
+                    "eventId": "EV_SNAP_REST_GITLAB_CLOSED_ISSUES_ASSIGNED_TO_MEMBER",
                     "fetcherConfigs": [
                         {
-                            "fetcherId": "FT_REST_GITLAB_ITEMS",
+                            "fetcherId": "FT_SNAP_REST_GITLAB_ISSUES",
                             "fetcherConfig": null
                         }
                     ],

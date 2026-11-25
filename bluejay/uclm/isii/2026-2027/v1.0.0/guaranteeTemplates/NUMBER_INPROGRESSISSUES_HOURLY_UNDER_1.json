@@ -14,10 +14,10 @@
             "metricName": "COUNT_INPROGRESSISSUES_MEMBER",
             "metricConfig": {
                 "event": {
-                    "eventId": "EV_GITHUB_ISSUES_BY_COLUMN",
+                    "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_BY_COLUMN_ASSIGNED_TO_MEMBERS_BY_TYPE",
                     "fetcherConfigs": [
                         {
-                            "fetcherId": "FT_GQL_GITHUB_PROJECTV2_ITEMS",
+                            "fetcherId": "FT_SNAP_GQL_GITHUB_PROJECTV2_ITEMS",
                             "fetcherConfig": null
                         }
                     ],

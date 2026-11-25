@@ -14,10 +14,10 @@
             "metricName": "SUM_LINES_ADDED_MEMBER",
             "metricConfig": {
                 "event": {
-                    "eventId": "EV_GITLAB_COMMITS",
+                    "eventId": "EV_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",
                     "fetcherConfigs": [
                         {
-                            "fetcherId": "FT_REST_GITLAB_COMMITS",
+                            "fetcherId": "FT_HIST_REST_GITLAB_COMMITS",
                             "fetcherConfig": null
                         }
                     ],

@@ -14,10 +14,10 @@
             "metricName": "COUNT_MERGE_REQUEST_COMMENTS_MEMBER",
             "metricConfig": {
                 "event": {
-                    "eventId": "EV_GITLAB_MR_COMMENTS",
+                    "eventId": "EV_HIST_GQL_GITLAB_MERGE_REQUEST_COMMENTS_AUTHORED_BY_MEMBER",
                     "fetcherConfigs": [
                         {
-                            "fetcherId": "FT_GQL_GITLAB_MERGE_REQUESTS",
+                            "fetcherId": "FT_HIST_GQL_GITLAB_MERGE_REQUESTS",
                             "fetcherConfig": null
                         }
                     ],
