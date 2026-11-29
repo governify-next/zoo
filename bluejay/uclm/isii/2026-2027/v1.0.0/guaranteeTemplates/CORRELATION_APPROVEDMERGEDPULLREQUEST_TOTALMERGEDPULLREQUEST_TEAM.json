@@ -5,13 +5,13 @@
         "description": "TPg - Each Pull Request should be approved before merging. (by Team, Weekly)",
         "example": "If 6 out of 8 merged PRs have at least one approved review, the value is (6/8)*100 = 75%"
     },
-    "numericExpression": "(COUNT_MERGED_PR_WITH_POSITIVE_REVIEWS_TEAM/COUNT_PR_MERGED_TEAM*100)",
+    "numericExpression": "(MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE/MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS*100)",
     "comparator": null,
     "threshold": null,
     "window": null,
     "metrics": [
         {
-            "metricName": "COUNT_MERGED_PR_WITH_POSITIVE_REVIEWS_TEAM",
+            "metricName": "MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE",
             "metricConfig": {
                 "event": {
                     "eventId": "EV_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_BY_STATE_MERGED_BY_MEMBER",
@@ -30,7 +30,7 @@
             }
         },
         {
-            "metricName": "COUNT_PR_MERGED_TEAM",
+            "metricName": "MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS",
             "metricConfig": {
                 "event": {
                     "eventId": "EV_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_MERGED_BY_MEMBER",

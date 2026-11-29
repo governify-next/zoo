@@ -5,13 +5,13 @@
         "description": "TPh.1 - Each developer should only merge a Pull Request if it is approved. (by Member, Weekly)",
         "example": "If a member merged 4 PRs and 3 had approved reviews, the value is (3/4)*100 = 75%"
     },
-    "numericExpression": "(COUNT_MERGED_PR_WITH_POSITIVE_REVIEWS_MEMBER/COUNT_PR_MERGED_MEMBER*100)",
+    "numericExpression": "(MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER/MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_MERGED_BY_MEMBER*100)",
     "comparator": null,
     "threshold": null,
     "window": null,
     "metrics": [
         {
-            "metricName": "COUNT_MERGED_PR_WITH_POSITIVE_REVIEWS_MEMBER",
+            "metricName": "MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER",
             "metricConfig": {
                 "event": {
                     "eventId": "EV_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_BY_STATE_MERGED_BY_MEMBER",
@@ -30,7 +30,7 @@
             }
         },
         {
-            "metricName": "COUNT_PR_MERGED_MEMBER",
+            "metricName": "MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_MERGED_BY_MEMBER",
             "metricConfig": {
                 "event": {
                     "eventId": "EV_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_MERGED_BY_MEMBER",

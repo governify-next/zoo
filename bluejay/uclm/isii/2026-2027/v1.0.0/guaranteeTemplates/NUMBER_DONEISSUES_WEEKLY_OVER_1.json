@@ -5,13 +5,13 @@
         "description": "TPf - Each developer should be finishing at least one issue with the \"Task\" type per week. (by Member, Weekly)",
         "example": "If a member completed 2 issues with the \"Task\" type this week, the value is 2"
     },
-    "numericExpression": "COUNT_DONEISSUES_MEMBER",
+    "numericExpression": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_UPDATED_IN_PERIOD_DONE_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE",
     "comparator": null,
     "threshold": null,
     "window": null,
     "metrics": [
         {
-            "metricName": "COUNT_DONEISSUES_MEMBER",
+            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_UPDATED_IN_PERIOD_DONE_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE",
             "metricConfig": {
                 "event": {
                     "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_UPDATED_IN_PERIOD_BY_COLUMN_ASSIGNED_TO_MEMBERS_BY_TYPE",
