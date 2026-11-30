@@ -1,7 +1,7 @@
 {
     "name": "GT_CORRELATION_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_OPEN_STATUS_IN_REVIEW_COLUMN_TASK_TYPE_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_REVIEW_COLUMN_TASK_TYPE",
     "info": {
-        "title": "Correlation In Review Issues with Open PR by Team",
+        "title": "Percentage of In Review Task Issues with Open Pull Requests by Team",
         "description": "When an issue with the \"Task\" type is moved to In Review, a Pull Request associated with that issue must be created.",
         "example": "If, of the 4 In Review issues with the \"Task\" type (#1, #2, #3 and #4), 2 have an open pull request (#1 and #2), the value is (2/4)*100 = 50%"
     },

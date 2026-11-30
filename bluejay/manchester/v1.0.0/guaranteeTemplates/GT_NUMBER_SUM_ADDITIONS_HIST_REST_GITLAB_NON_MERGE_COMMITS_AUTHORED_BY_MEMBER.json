@@ -1,7 +1,7 @@
 {
     "name": "GT_NUMBER_SUM_ADDITIONS_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",
     "info": {
-        "title": "Number of Lines Added per Member",
+        "title": "Number of Lines Added in Non-Merge Commits Authored per Member",
         "description": "Number of lines of code added by each member. Sum additions across commits.",
         "example": "If alice added 15 lines in her non-merge commits of the period (10 in A and 5 in B), the value is 15"
     },

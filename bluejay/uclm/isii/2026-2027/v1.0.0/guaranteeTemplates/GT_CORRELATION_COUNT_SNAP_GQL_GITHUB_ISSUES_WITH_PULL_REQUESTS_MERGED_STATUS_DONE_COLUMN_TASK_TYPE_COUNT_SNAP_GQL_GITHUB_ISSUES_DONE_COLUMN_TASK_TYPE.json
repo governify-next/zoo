@@ -1,7 +1,7 @@
 {
     "name": "GT_CORRELATION_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_DONE_COLUMN_TASK_TYPE_COUNT_SNAP_GQL_GITHUB_ISSUES_DONE_COLUMN_TASK_TYPE",
     "info": {
-        "title": "Correlation Done Issues with Merged PR by Team",
+        "title": "Percentage of Done Task Issues with Merged Pull Requests by Team",
         "description": "When an issue with the \"Task\" type is moved to Done, the Pull Request associated to the issue must be merged.",
         "example": "If, of the 4 Done issues with the \"Task\" type (#1, #2, #3 and #4), 3 have a merged pull request (#1, #2 and #3), the value is (3/4)*100 = 75%"
     },

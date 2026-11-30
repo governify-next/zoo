@@ -1,7 +1,7 @@
 {
     "name": "GT_CORRELATION_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE",
     "info": {
-        "title": "Correlation In Progress Issues with New Branch by Team",
+        "title": "Percentage of In Progress Task Issues with Branches by Team",
         "description": "When an issue with the \"Task\" type is moved to In Progress, a branch associated to this issue must be created.",
         "example": "If, of the 4 In Progress issues with the \"Task\" type (#1, #2, #3 and #4), 3 have an associated branch (#1, #2 and #3), the value is (3/4)*100 = 75%"
     },

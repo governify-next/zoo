@@ -1,7 +1,7 @@
 {
     "name": "GT_NUMBER_SUM_DELETIONS_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",
     "info": {
-        "title": "Number of Lines Deleted per Member",
+        "title": "Number of Lines Deleted in Non-Merge Commits Authored per Member",
         "description": "Number of lines of code deleted by each member. Sum deletions across commits.",
         "example": "If alice deleted 10 lines in her non-merge commits of the period (8 in A and 2 in B), the value is 10"
     },

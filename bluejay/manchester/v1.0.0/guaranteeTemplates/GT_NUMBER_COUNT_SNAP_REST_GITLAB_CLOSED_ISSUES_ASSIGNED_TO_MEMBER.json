@@ -1,7 +1,7 @@
 {
   "name": "GT_NUMBER_COUNT_SNAP_REST_GITLAB_CLOSED_ISSUES_ASSIGNED_TO_MEMBER",
   "info": {
-    "title": "Number of Closed Items per Member",
+    "title": "Number of Closed Issues Assigned per Member",
     "description": "Number of assigned items closed for each member.",
     "example": "If 2 issues assigned to alice were closed in the period (#1 and #2), the value is 2"
   },

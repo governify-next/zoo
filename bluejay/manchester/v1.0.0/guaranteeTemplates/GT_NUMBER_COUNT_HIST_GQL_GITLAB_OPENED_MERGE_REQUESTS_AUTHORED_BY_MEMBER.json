@@ -1,7 +1,7 @@
 {
     "name": "GT_NUMBER_COUNT_HIST_GQL_GITLAB_OPENED_MERGE_REQUESTS_AUTHORED_BY_MEMBER",
     "info": {
-        "title": "Number of Merge Requests Opened per Member",
+        "title": "Number of Opened Merge Requests Authored per Member",
         "description": "Number of merge requests opened by each member.",
         "example": "If alice opened 2 merge requests in the period (!1 and !2), the value is 2"
     },

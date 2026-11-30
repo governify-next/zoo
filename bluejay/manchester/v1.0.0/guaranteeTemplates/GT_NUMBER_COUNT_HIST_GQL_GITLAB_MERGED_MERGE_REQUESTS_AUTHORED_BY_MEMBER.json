@@ -1,7 +1,7 @@
 {
     "name": "GT_NUMBER_COUNT_HIST_GQL_GITLAB_MERGED_MERGE_REQUESTS_AUTHORED_BY_MEMBER",
     "info": {
-        "title": "Number of Merge Requests Merged per Member",
+        "title": "Number of Merged Merge Requests Authored per Member",
         "description": "Number of authored merge requests merged for each member.",
         "example": "If 2 merge requests authored by alice were merged in the period (!1 and !2), the value is 2"
     },

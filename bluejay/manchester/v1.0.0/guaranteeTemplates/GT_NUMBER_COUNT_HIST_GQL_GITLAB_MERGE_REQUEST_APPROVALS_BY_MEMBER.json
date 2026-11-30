@@ -1,7 +1,7 @@
 {
     "name": "GT_NUMBER_COUNT_HIST_GQL_GITLAB_MERGE_REQUEST_APPROVALS_BY_MEMBER",
     "info": {
-        "title": "Number of Approvals Submitted on Merge Requests per Member",
+        "title": "Number of Merge Request Approvals per Member",
         "description": "Number of approvals submitted on merge requests by each member.",
         "example": "If alice submitted 2 approvals on merge requests in the period (!1 and !2), the value is 2"
     },

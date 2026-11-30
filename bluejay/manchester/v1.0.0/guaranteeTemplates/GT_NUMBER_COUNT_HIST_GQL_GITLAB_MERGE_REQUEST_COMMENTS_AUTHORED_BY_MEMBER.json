@@ -1,7 +1,7 @@
 {
     "name": "GT_NUMBER_COUNT_HIST_GQL_GITLAB_MERGE_REQUEST_COMMENTS_AUTHORED_BY_MEMBER",
     "info": {
-        "title": "Number of Comments Posted on Merge Requests per Member",
+        "title": "Number of Merge Request Comments Authored per Member",
         "description": "Number of comments posted on merge requests by each member. Count by comment submission date and attribute to the comment author. Exclude system-generated notes.",
         "example": "If alice posted 3 comments on merge requests in the period (2 on !1 and 1 on !2), the value is 3"
     },

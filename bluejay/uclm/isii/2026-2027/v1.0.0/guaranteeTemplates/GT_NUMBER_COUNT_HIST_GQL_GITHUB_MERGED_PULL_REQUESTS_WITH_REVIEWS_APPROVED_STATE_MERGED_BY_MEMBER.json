@@ -1,7 +1,7 @@
 {
     "name": "GT_NUMBER_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER",
     "info": {
-        "title": "Number of Approved Merged PRs per Member",
+        "title": "Number of Pull Requests with Approved Reviews Merged per Member",
         "description": "Number of Pull Requests with at least one approved review merged by each developer.",
         "example": "If alice merged 3 pull requests with an approved review in the period (#1, #2 and #3), the value is 3"
     },

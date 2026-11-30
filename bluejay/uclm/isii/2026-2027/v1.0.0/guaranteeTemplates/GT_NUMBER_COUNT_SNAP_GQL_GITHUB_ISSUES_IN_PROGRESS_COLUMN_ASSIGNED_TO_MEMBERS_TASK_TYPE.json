@@ -1,7 +1,7 @@
 {
     "name": "GT_NUMBER_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE",
     "info": {
-        "title": "Number of In Progress Issues per Member",
+        "title": "Number of In Progress Task Issues Assigned per Member",
         "description": "Number of issues with the \"Task\" type in In Progress assigned to each developer.",
         "example": "If alice has 2 In Progress issues with the \"Task\" type assigned (#1 and #2), the value is 2"
     },

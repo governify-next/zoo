@@ -1,7 +1,7 @@
 {
     "name": "GT_CORRELATION_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS",
     "info": {
-        "title": "Correlation Approved Merged Pull Requests by Team",
+        "title": "Percentage of Merged Pull Requests with Approved Reviews by Team",
         "description": "Each Pull Request should be approved before merging.",
         "example": "If, of the 4 pull requests merged in the period (#1, #2, #3 and #4), 3 have an approved review (#1, #2 and #3), the value is (3/4)*100 = 75%"
     },
