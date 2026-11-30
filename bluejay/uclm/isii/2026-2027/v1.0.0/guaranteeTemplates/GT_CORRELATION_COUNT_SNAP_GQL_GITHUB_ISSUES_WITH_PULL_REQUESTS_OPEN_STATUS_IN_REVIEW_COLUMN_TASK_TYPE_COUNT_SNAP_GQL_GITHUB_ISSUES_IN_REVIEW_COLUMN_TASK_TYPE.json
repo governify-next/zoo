@@ -15,7 +15,7 @@
             "info": {
                 "title": "In Review Task Issues with Open Pull Requests",
                 "description": "Number of issues with the \"Task\" type in In Review that have at least one open pull request.",
-                "example": "If 3 of the 4 In Review issues with the \"Task\" type have an open pull request, the value is 3"
+                "example": "If columns is [\"In Review\"], status is \"OPEN\" and type is \"Task\", from #1 and #2 (In Review, Task, open PR), #3 (In Review, Task, merged PR) and #4 (Done, Task, open PR) the event returns #1 and #2, so the value is 2"
             },
             "metricConfig": {
                 "event": {
@@ -39,7 +39,7 @@
             "info": {
                 "title": "In Review Task Issues",
                 "description": "Number of issues with the \"Task\" type in In Review.",
-                "example": "If the team has 4 issues with the \"Task\" type in In Review, the value is 4"
+                "example": "If columns is [\"In Review\"] and type is \"Task\", from #1 (In Review, Task, alice), #2 (In Review, Bug, alice), #3 (Done, Task, alice) and #4 (In Review, Task, bob) the event returns #1 and #4, so the value is 2"
             },
             "metricConfig": {
                 "event": {

@@ -15,7 +15,7 @@
             "info": {
                 "title": "Approved Pull Requests Merged by Member",
                 "description": "Number of pull requests merged by each member in the period with at least one approved review.",
-                "example": "If a member merged 4 pull requests in the period and 3 have an approved review, the value is 3"
+                "example": "With a weekly window, if reviewState is \"APPROVED\" and username is \"alice\", from #1 and #2 (merged by alice this week, approved), #3 (merged by alice this week, only commented) and #4 (merged by bob this week, approved) the event returns #1 and #2, so the value is 2"
             },
             "metricConfig": {
                 "event": {

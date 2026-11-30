@@ -15,7 +15,7 @@
             "info": {
                 "title": "Merged Merge Requests Authored by Member",
                 "description": "Number of merge requests authored by each member that were merged in the period.",
-                "example": "If 3 merge requests authored by a member were merged in the period, the value is 3"
+                "example": "With a weekly window, if username is \"alice\", from !1 (by alice, merged by bob this week), !2 (by alice, merged this week), !3 (by alice, still open) and !4 (by bob, merged this week) the event returns !1 and !2, so the value is 2"
             },
             "metricConfig": {
                 "event": {

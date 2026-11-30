@@ -15,7 +15,7 @@
             "info": {
                 "title": "Done Task Issues Updated in Period Assigned to Member",
                 "description": "Number of issues with the \"Task\" type in Done updated in the period and assigned to each member.",
-                "example": "If a member moved 3 issues with the \"Task\" type to Done in the period, the value is 3"
+                "example": "With a weekly window, if columns is [\"Done\"], type is \"Task\" and usernames is [\"alice\"], from #1 and #2 (Done, Task, alice, updated this week), #3 (Done, Task, alice, updated last week) and #4 (Done, Task, bob, updated this week) the event returns #1 and #2, so the value is 2"
             },
             "metricConfig": {
                 "event": {

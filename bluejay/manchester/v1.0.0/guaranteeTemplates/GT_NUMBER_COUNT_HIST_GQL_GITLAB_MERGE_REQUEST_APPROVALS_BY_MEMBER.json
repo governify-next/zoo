@@ -15,7 +15,7 @@
             "info": {
                 "title": "Merge Request Approvals by Member",
                 "description": "Number of approvals submitted by each member on merge requests in the period.",
-                "example": "If a member approved 4 merge requests in the period, the value is 4"
+                "example": "With a weekly window, if username is \"alice\" and this week she approved !1 and !2, later revoking !2, while bob approved !3, the event returns her 2 approvals, so the value is 2"
             },
             "metricConfig": {
                 "event": {

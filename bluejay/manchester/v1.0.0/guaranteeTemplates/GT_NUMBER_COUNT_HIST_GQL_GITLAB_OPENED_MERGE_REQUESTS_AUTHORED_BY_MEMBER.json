@@ -15,7 +15,7 @@
             "info": {
                 "title": "Opened Merge Requests Authored by Member",
                 "description": "Number of merge requests opened by each member in the period.",
-                "example": "If a member opened 2 merge requests in the period, the value is 2"
+                "example": "With a weekly window, if username is \"alice\", from !1 (opened by alice this week, already merged), !2 (opened by alice this week), !3 (opened by alice last week) and !4 (opened by bob this week) the event returns !1 and !2, so the value is 2"
             },
             "metricConfig": {
                 "event": {

@@ -15,7 +15,7 @@
             "info": {
                 "title": "Merge Request Comments Authored by Member",
                 "description": "Number of comments posted by each member on merge requests in the period.",
-                "example": "If a member posted 6 comments on merge requests in the period, the value is 6"
+                "example": "With a weekly window, if username is \"alice\" and this week she posted 2 comments on !1 and 1 on !2 while bob posted 1 on !1, the event returns her 3 comments, so the value is 3"
             },
             "metricConfig": {
                 "event": {

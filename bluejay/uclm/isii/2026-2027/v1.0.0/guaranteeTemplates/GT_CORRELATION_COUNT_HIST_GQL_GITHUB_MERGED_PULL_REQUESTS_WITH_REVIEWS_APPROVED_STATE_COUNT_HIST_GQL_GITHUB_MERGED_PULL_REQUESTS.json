@@ -15,7 +15,7 @@
             "info": {
                 "title": "Approved Merged Pull Requests",
                 "description": "Number of pull requests merged in the period with at least one approved review.",
-                "example": "If 6 of the 8 pull requests merged in the period have an approved review, the value is 6"
+                "example": "With a weekly window, if reviewState is \"APPROVED\", from #1 (merged by alice this week, approved), #2 (merged by alice this week, only commented) and #3 (merged by bob this week, approved) the event returns #1 and #3, so the value is 2"
             },
             "metricConfig": {
                 "event": {
@@ -39,7 +39,7 @@
             "info": {
                 "title": "Merged Pull Requests",
                 "description": "Number of pull requests merged in the period.",
-                "example": "If 8 pull requests were merged in the period, the value is 8"
+                "example": "With a weekly window, from #1 (merged by alice this week), #2 (merged by bob this week) and #3 (merged by alice last week) the event returns #1 and #2, so the value is 2"
             },
             "metricConfig": {
                 "event": {

@@ -15,7 +15,7 @@
             "info": {
                 "title": "Done Task Issues with Merged Pull Requests",
                 "description": "Number of issues with the \"Task\" type in Done that have at least one merged pull request.",
-                "example": "If 5 of the 6 Done issues with the \"Task\" type have a merged pull request, the value is 5"
+                "example": "If columns is [\"Done\"], status is \"MERGED\" and type is \"Task\", from #1 and #2 (Done, Task, merged PR), #3 (Done, Task, open PR) and #4 (In Review, Task, merged PR) the event returns #1 and #2, so the value is 2"
             },
             "metricConfig": {
                 "event": {
@@ -39,7 +39,7 @@
             "info": {
                 "title": "Done Task Issues",
                 "description": "Number of issues with the \"Task\" type in Done.",
-                "example": "If the team has 6 issues with the \"Task\" type in Done, the value is 6"
+                "example": "If columns is [\"Done\"] and type is \"Task\", from #1 (Done, Task, alice), #2 (Done, Bug, alice), #3 (In Progress, Task, alice) and #4 (Done, Task, bob) the event returns #1 and #4, so the value is 2"
             },
             "metricConfig": {
                 "event": {
