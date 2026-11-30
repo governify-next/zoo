@@ -3,7 +3,7 @@
     "info": {
         "title": "Correlation Approved Merged Pull Requests per Member",
         "description": "Each developer should only merge a Pull Request if it is approved.",
-        "example": "If a member merged 4 PRs and 3 had approved reviews, the value is (3/4)*100 = 75%"
+        "example": "If, of the 4 pull requests merged by alice in the period (#1, #2, #3 and #4), 3 have an approved review (#1, #2 and #3), the value for alice is (3/4)*100 = 75%"
     },
     "numericExpression": "(MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER/MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_MERGED_BY_MEMBER*100)",
     "comparator": null,
@@ -15,7 +15,7 @@
             "info": {
                 "title": "Approved Pull Requests Merged by Member",
                 "description": "Number of pull requests merged by each member in the period with at least one approved review.",
-                "example": "With a weekly window, if reviewState is \"APPROVED\" and username is \"alice\", from #1 and #2 (merged by alice this week, approved), #3 (merged by alice this week, only commented) and #4 (merged by bob this week, approved) the event returns #1 and #2, so the value is 2"
+                "example": "With a weekly window, if reviewState is \"APPROVED\" and username is \"alice\", from #1, #2 and #3 (merged by alice this week, approved), #4 (merged by alice this week, only commented), #5 (merged by bob this week, approved) and #6 (merged by alice last week, approved) the event returns #1, #2 and #3, so the value is 3"
             },
             "metricConfig": {
                 "event": {
@@ -39,7 +39,7 @@
             "info": {
                 "title": "Pull Requests Merged by Member",
                 "description": "Number of pull requests merged by each member in the period.",
-                "example": "With a weekly window, if username is \"alice\", from #1 and #2 (merged by alice this week), #3 (merged by bob this week) and #4 (merged by alice last week) the event returns #1 and #2, so the value is 2"
+                "example": "With a weekly window, if username is \"alice\", from #1, #2, #3 and #4 (merged by alice this week), #5 (merged by bob this week) and #6 (merged by alice last week) the event returns #1, #2, #3 and #4, so the value is 4"
             },
             "metricConfig": {
                 "event": {

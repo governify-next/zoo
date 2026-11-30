@@ -3,7 +3,7 @@
     "info": {
         "title": "Correlation In Progress Issues with New Branch by Team",
         "description": "When an issue with the \"Task\" type is moved to In Progress, a branch associated to this issue must be created.",
-        "example": "If 4 out of 5 In Progress issues with the \"Task\" type have an associated branch, the value is (4/5)*100 = 80%"
+        "example": "If, of the 4 In Progress issues with the \"Task\" type (#1, #2, #3 and #4), 3 have an associated branch (#1, #2 and #3), the value is (3/4)*100 = 75%"
     },
     "numericExpression": "(MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE/MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE*100)",
     "comparator": null,
@@ -15,7 +15,7 @@
             "info": {
                 "title": "In Progress Task Issues with Branches",
                 "description": "Number of issues with the \"Task\" type in In Progress that have at least one associated branch.",
-                "example": "If columns is [\"In Progress\"] and type is \"Task\", from #1 and #2 (In Progress, Task, with branch), #3 (In Progress, Task, no branch) and #4 (Done, Task, with branch) the event returns #1 and #2, so the value is 2"
+                "example": "If columns is [\"In Progress\"] and type is \"Task\", from #1, #2 and #3 (In Progress, Task, with branch), #4 (In Progress, Task, no branch), #5 (In Progress, Bug, with branch) and #6 (Done, Task, with branch) the event returns #1, #2 and #3, so the value is 3"
             },
             "metricConfig": {
                 "event": {
@@ -39,7 +39,7 @@
             "info": {
                 "title": "In Progress Task Issues",
                 "description": "Number of issues with the \"Task\" type in In Progress.",
-                "example": "If columns is [\"In Progress\"] and type is \"Task\", from #1 (In Progress, Task, alice), #2 (In Progress, Bug, alice), #3 (Done, Task, alice) and #4 (In Progress, Task, bob) the event returns #1 and #4, so the value is 2"
+                "example": "If columns is [\"In Progress\"] and type is \"Task\", from #1 and #2 (In Progress, Task, alice), #3 and #4 (In Progress, Task, bob), #5 (In Progress, Bug, alice) and #6 (Done, Task, alice) the event returns #1, #2, #3 and #4, so the value is 4"
             },
             "metricConfig": {
                 "event": {

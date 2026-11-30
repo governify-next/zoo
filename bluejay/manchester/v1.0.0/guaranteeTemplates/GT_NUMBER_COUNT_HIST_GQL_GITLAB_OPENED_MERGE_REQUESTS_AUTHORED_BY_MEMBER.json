@@ -3,7 +3,7 @@
     "info": {
         "title": "Number of Merge Requests Opened per Member",
         "description": "Number of merge requests opened by each member.",
-        "example": "If a member opened 2 merge requests in the period, including one already merged, the value is 2"
+        "example": "If alice opened 2 merge requests in the period (!1 and !2), the value is 2"
     },
     "numericExpression": "MT_COUNT_HIST_GQL_GITLAB_OPENED_MERGE_REQUESTS_AUTHORED_BY_MEMBER",
     "comparator": null,

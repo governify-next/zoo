@@ -3,7 +3,7 @@
     "info": {
         "title": "Number of Done Issues per Member",
         "description": "Number of issues with the \"Task\" type moved to Done during the period and assigned to each developer.",
-        "example": "If a member completed 2 issues with the \"Task\" type in the period, the value is 2"
+        "example": "If alice has 2 Done issues with the \"Task\" type assigned and updated in the period (#1 and #2), the value is 2"
     },
     "numericExpression": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_UPDATED_IN_PERIOD_DONE_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE",
     "comparator": null,

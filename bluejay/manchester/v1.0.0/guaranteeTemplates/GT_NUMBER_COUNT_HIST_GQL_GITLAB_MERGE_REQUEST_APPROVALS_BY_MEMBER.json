@@ -3,7 +3,7 @@
     "info": {
         "title": "Number of Approvals Submitted on Merge Requests per Member",
         "description": "Number of approvals submitted on merge requests by each member.",
-        "example": "If a member submitted 2 approvals on merge requests in the period, the value is 2"
+        "example": "If alice submitted 2 approvals on merge requests in the period (!1 and !2), the value is 2"
     },
     "numericExpression": "MT_COUNT_HIST_GQL_GITLAB_MERGE_REQUEST_APPROVALS_BY_MEMBER",
     "comparator": null,

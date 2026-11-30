@@ -3,7 +3,7 @@
   "info": {
     "title": "Number of Closed Items per Member",
     "description": "Number of assigned items closed for each member.",
-    "example": "If a member has 2 distinct assigned items closed in the period, the value is 2"
+    "example": "If 2 issues assigned to alice were closed in the period (#1 and #2), the value is 2"
   },
   "numericExpression": "MT_COUNT_SNAP_REST_GITLAB_CLOSED_ISSUES_ASSIGNED_TO_MEMBER",
   "comparator": null,

@@ -3,7 +3,7 @@
     "info": {
         "title": "Number of Approved Merged PRs per Member",
         "description": "Number of Pull Requests with at least one approved review merged by each developer.",
-        "example": "If a member merged 3 PRs and 2 had approved reviews, the value is 2"
+        "example": "If alice merged 3 pull requests with an approved review in the period (#1, #2 and #3), the value is 3"
     },
     "numericExpression": "MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER",
     "comparator": null,
@@ -15,7 +15,7 @@
             "info": {
                 "title": "Approved Pull Requests Merged by Member",
                 "description": "Number of pull requests merged by each member in the period with at least one approved review.",
-                "example": "With a weekly window, if reviewState is \"APPROVED\" and username is \"alice\", from #1 and #2 (merged by alice this week, approved), #3 (merged by alice this week, only commented) and #4 (merged by bob this week, approved) the event returns #1 and #2, so the value is 2"
+                "example": "With a weekly window, if reviewState is \"APPROVED\" and username is \"alice\", from #1, #2 and #3 (merged by alice this week, approved), #4 (merged by alice this week, only commented), #5 (merged by bob this week, approved) and #6 (merged by alice last week, approved) the event returns #1, #2 and #3, so the value is 3"
             },
             "metricConfig": {
                 "event": {

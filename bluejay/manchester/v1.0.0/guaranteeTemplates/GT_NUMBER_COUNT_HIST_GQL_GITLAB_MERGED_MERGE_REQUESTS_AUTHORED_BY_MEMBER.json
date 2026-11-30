@@ -3,7 +3,7 @@
     "info": {
         "title": "Number of Merge Requests Merged per Member",
         "description": "Number of authored merge requests merged for each member.",
-        "example": "If a member authored 2 merge requests merged in the period, even though they were opened earlier, the value is 2"
+        "example": "If 2 merge requests authored by alice were merged in the period (!1 and !2), the value is 2"
     },
     "numericExpression": "MT_COUNT_HIST_GQL_GITLAB_MERGED_MERGE_REQUESTS_AUTHORED_BY_MEMBER",
     "comparator": null,
