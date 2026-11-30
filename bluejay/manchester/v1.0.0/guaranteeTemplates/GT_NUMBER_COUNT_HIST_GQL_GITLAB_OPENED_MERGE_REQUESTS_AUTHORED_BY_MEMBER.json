@@ -11,9 +11,9 @@
     "window": null,
     "metrics": [
         {
-            "metricId": "MT_COUNT_HIST_GQL_GITLAB_OPENED_MERGE_REQUESTS_AUTHORED_BY_MEMBER",
+            "metricName": "MT_COUNT_HIST_GQL_GITLAB_OPENED_MERGE_REQUESTS_AUTHORED_BY_MEMBER",
             "info": {
-                "title": "Opened Merge Requests Authored by Member",
+                "title": "Count of Opened Merge Requests Authored per Member",
                 "description": "Number of merge requests opened by each member in the period.",
                 "example": "With a weekly window, if username is \"alice\", from !1 (opened by alice this week, already merged), !2 (opened by alice this week), !3 (opened by alice last week) and !4 (opened by bob this week) the event returns !1 and !2, so the value is 2"
             },

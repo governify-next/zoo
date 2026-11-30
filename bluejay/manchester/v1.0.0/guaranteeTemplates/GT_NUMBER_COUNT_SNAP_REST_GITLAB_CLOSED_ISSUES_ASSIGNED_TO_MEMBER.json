@@ -11,9 +11,9 @@
   "window": null,
   "metrics": [
     {
-      "metricId": "MT_COUNT_SNAP_REST_GITLAB_CLOSED_ISSUES_ASSIGNED_TO_MEMBER",
+      "metricName": "MT_COUNT_SNAP_REST_GITLAB_CLOSED_ISSUES_ASSIGNED_TO_MEMBER",
       "info": {
-        "title": "Closed Issues Assigned to Member",
+        "title": "Count of Closed Issues Assigned per Member",
         "description": "Number of closed issues in the period and assigned to each member.",
         "example": "With a weekly window, if username is \"alice\", from #1 (assigned to alice, closed by bob this week), #2 (assigned to alice, closed this week), #3 (assigned to alice, open) and #4 (assigned to bob, closed this week) the event returns #1 and #2, so the value is 2"
       },

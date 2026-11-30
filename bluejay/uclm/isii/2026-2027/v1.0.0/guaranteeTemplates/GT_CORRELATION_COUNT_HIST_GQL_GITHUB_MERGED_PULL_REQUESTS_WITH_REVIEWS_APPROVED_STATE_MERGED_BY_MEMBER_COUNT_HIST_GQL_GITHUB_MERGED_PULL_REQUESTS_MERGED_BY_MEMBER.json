@@ -11,9 +11,9 @@
     "window": null,
     "metrics": [
         {
-            "metricId": "MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER",
+            "metricName": "MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER",
             "info": {
-                "title": "Approved Pull Requests Merged by Member",
+                "title": "Count of Pull Requests with Approved Reviews Merged per Member",
                 "description": "Number of pull requests merged by each member in the period with at least one approved review.",
                 "example": "With a weekly window, if reviewState is \"APPROVED\" and username is \"alice\", from #1, #2 and #3 (merged by alice this week, approved), #4 (merged by alice this week, only commented), #5 (merged by bob this week, approved) and #6 (merged by alice last week, approved) the event returns #1, #2 and #3, so the value is 3"
             },
@@ -35,9 +35,9 @@
             }
         },
         {
-            "metricId": "MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_MERGED_BY_MEMBER",
+            "metricName": "MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_MERGED_BY_MEMBER",
             "info": {
-                "title": "Pull Requests Merged by Member",
+                "title": "Count of Pull Requests Merged per Member",
                 "description": "Number of pull requests merged by each member in the period.",
                 "example": "With a weekly window, if username is \"alice\", from #1, #2, #3 and #4 (merged by alice this week), #5 (merged by bob this week) and #6 (merged by alice last week) the event returns #1, #2, #3 and #4, so the value is 4"
             },

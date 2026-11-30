@@ -11,9 +11,9 @@
     "window": null,
     "metrics": [
         {
-            "metricId": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_DIFFERENT_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE",
+            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_DIFFERENT_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE",
             "info": {
-                "title": "Different Branches of In Progress Task Issues",
+                "title": "Count of In Progress Task Issues with Different Branches",
                 "description": "Number of issues with the \"Task\" type in In Progress that link at least one branch not already linked by a previous issue.",
                 "example": "If columns is [\"In Progress\"] and type is \"Task\", from #1 (In Progress, Task, feat/a), #2 (In Progress, Task, feat/a), #3 (In Progress, Task, feat/b and feat/c), #4 (In Progress, Task, no branch), #5 (In Progress, Bug, feat/d) and #6 (Done, Task, feat/e) the event returns #1 and #3, so the value is 2"
             },
@@ -35,9 +35,9 @@
             }
         },
         {
-            "metricId": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE",
+            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE",
             "info": {
-                "title": "In Progress Task Issues",
+                "title": "Count of In Progress Task Issues",
                 "description": "Number of issues with the \"Task\" type in In Progress.",
                 "example": "If columns is [\"In Progress\"] and type is \"Task\", from #1 and #2 (In Progress, Task, alice), #3 and #4 (In Progress, Task, bob), #5 (In Progress, Bug, alice) and #6 (Done, Task, alice) the event returns #1, #2, #3 and #4, so the value is 4"
             },

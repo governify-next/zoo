@@ -11,9 +11,9 @@
     "window": null,
     "metrics": [
         {
-            "metricId": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_UPDATED_IN_PERIOD_DONE_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE",
+            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_UPDATED_IN_PERIOD_DONE_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE",
             "info": {
-                "title": "Done Task Issues Updated in Period Assigned to Member",
+                "title": "Count of Done Task Issues Updated in Period Assigned per Member",
                 "description": "Number of issues with the \"Task\" type in Done updated in the period and assigned to each member.",
                 "example": "With a weekly window, if columns is [\"Done\"], type is \"Task\" and usernames is [\"alice\"], from #1 and #2 (Done, Task, alice, updated this week), #3 (Done, Task, alice, updated last week) and #4 (Done, Task, bob, updated this week) the event returns #1 and #2, so the value is 2"
             },

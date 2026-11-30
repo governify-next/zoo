@@ -11,9 +11,9 @@
     "window": null,
     "metrics": [
         {
-            "metricId": "MT_SUM_ADDITIONS_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",
+            "metricName": "MT_SUM_ADDITIONS_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",
             "info": {
-                "title": "Lines Added in Non-Merge Commits Authored by Member",
+                "title": "Sum of Lines Added in Non-Merge Commits Authored per Member",
                 "description": "Sum of the lines added in the non-merge commits authored by each member in the period.",
                 "example": "With a weekly window, if username is \"alice\", from A (by alice this week, 10 lines added), B (by alice this week, 5 lines added), C (merge commit by alice this week, 30 lines added) and D (by bob this week, 8 lines added) the event returns A and B, so the value is 10 + 5 = 15"
             },

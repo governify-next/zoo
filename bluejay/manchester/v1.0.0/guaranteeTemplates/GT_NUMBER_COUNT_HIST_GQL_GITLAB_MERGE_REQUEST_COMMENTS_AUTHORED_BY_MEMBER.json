@@ -11,9 +11,9 @@
     "window": null,
     "metrics": [
         {
-            "metricId": "MT_COUNT_HIST_GQL_GITLAB_MERGE_REQUEST_COMMENTS_AUTHORED_BY_MEMBER",
+            "metricName": "MT_COUNT_HIST_GQL_GITLAB_MERGE_REQUEST_COMMENTS_AUTHORED_BY_MEMBER",
             "info": {
-                "title": "Merge Request Comments Authored by Member",
+                "title": "Count of Merge Request Comments Authored per Member",
                 "description": "Number of comments posted by each member on merge requests in the period.",
                 "example": "With a weekly window, if username is \"alice\" and this week she posted 2 comments on !1 and 1 on !2 while bob posted 1 on !1, the event returns her 3 comments, so the value is 3"
             },

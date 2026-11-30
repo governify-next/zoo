@@ -11,9 +11,9 @@
     "window": null,
     "metrics": [
         {
-            "metricId": "MT_COUNT_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",
+            "metricName": "MT_COUNT_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",
             "info": {
-                "title": "Non-Merge Commits Authored by Member",
+                "title": "Count of Non-Merge Commits Authored per Member",
                 "description": "Number of commits authored by each member in the period, excluding merge commits.",
                 "example": "With a weekly window, if username is \"alice\", from A and B (by alice this week), C (merge commit by alice this week) and D (by bob this week) the event returns A and B, so the value is 2"
             },

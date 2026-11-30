@@ -11,9 +11,9 @@
     "window": null,
     "metrics": [
         {
-            "metricId": "MT_COUNT_HIST_GQL_GITLAB_MERGE_REQUEST_APPROVALS_BY_MEMBER",
+            "metricName": "MT_COUNT_HIST_GQL_GITLAB_MERGE_REQUEST_APPROVALS_BY_MEMBER",
             "info": {
-                "title": "Merge Request Approvals by Member",
+                "title": "Count of Merge Request Approvals per Member",
                 "description": "Number of approvals submitted by each member on merge requests in the period.",
                 "example": "With a weekly window, if username is \"alice\" and this week she approved !1 and !2, later revoking !2, while bob approved !3, the event returns her 2 approvals, so the value is 2"
             },

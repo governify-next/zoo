@@ -11,9 +11,9 @@
     "window": null,
     "metrics": [
         {
-            "metricId": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_OPEN_STATUS_IN_REVIEW_COLUMN_TASK_TYPE",
+            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_OPEN_STATUS_IN_REVIEW_COLUMN_TASK_TYPE",
             "info": {
-                "title": "In Review Task Issues with Open Pull Requests",
+                "title": "Count of In Review Task Issues with Open Pull Requests",
                 "description": "Number of issues with the \"Task\" type in In Review that have at least one open pull request.",
                 "example": "If columns is [\"In Review\"], status is \"OPEN\" and type is \"Task\", from #1 and #2 (In Review, Task, open PR), #3 and #4 (In Review, Task, merged PR), #5 (In Review, Bug, open PR) and #6 (Done, Task, open PR) the event returns #1 and #2, so the value is 2"
             },
@@ -35,9 +35,9 @@
             }
         },
         {
-            "metricId": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_REVIEW_COLUMN_TASK_TYPE",
+            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_REVIEW_COLUMN_TASK_TYPE",
             "info": {
-                "title": "In Review Task Issues",
+                "title": "Count of In Review Task Issues",
                 "description": "Number of issues with the \"Task\" type in In Review.",
                 "example": "If columns is [\"In Review\"] and type is \"Task\", from #1 and #2 (In Review, Task, alice), #3 and #4 (In Review, Task, bob), #5 (In Review, Bug, alice) and #6 (Done, Task, alice) the event returns #1, #2, #3 and #4, so the value is 4"
             },

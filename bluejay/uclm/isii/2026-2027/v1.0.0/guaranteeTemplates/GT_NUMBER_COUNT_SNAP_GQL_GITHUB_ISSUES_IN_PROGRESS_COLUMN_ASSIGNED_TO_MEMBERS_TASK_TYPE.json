@@ -11,9 +11,9 @@
     "window": null,
     "metrics": [
         {
-            "metricId": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE",
+            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE",
             "info": {
-                "title": "In Progress Task Issues Assigned to Member",
+                "title": "Count of In Progress Task Issues Assigned per Member",
                 "description": "Number of issues with the \"Task\" type in In Progress assigned to each member.",
                 "example": "If columns is [\"In Progress\"], type is \"Task\" and usernames is [\"alice\"], from #1 and #2 (In Progress, Task, alice), #3 (In Progress, Bug, alice), #4 (Done, Task, alice) and #5 (In Progress, Task, bob) the event returns #1 and #2, so the value is 2"
             },
