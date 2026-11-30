@@ -1,9 +1,9 @@
 {
-    "name": "NUMBER_OPENEDMERGEREQUEST_MEMBER",
+    "name": "GT_NUMBER_COUNT_HIST_GQL_GITLAB_OPENED_MERGE_REQUESTS_AUTHORED_BY_MEMBER",
     "info": {
-        "title": "TP3 - Number of Merge Requests Opened per Member",
-        "description": "Open at least one merge request each week. (by Member, Weekly)",
-        "example": "If a member opened 2 merge requests this week, including one already merged, the value is 2"
+        "title": "Number of Merge Requests Opened per Member",
+        "description": "Number of merge requests opened by each member.",
+        "example": "If a member opened 2 merge requests in the period, including one already merged, the value is 2"
     },
     "numericExpression": "MT_COUNT_HIST_GQL_GITLAB_OPENED_MERGE_REQUESTS_AUTHORED_BY_MEMBER",
     "comparator": null,

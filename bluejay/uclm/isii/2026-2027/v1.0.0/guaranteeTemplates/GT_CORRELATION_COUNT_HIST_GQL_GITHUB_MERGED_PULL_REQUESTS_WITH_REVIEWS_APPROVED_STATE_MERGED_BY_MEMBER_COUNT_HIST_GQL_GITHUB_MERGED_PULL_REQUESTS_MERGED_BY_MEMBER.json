@@ -1,8 +1,8 @@
 {
-    "name": "CORRELATION_APPROVEDMERGEDPULLREQUEST_TOTALMERGEDPULLREQUEST_MEMBER",
+    "name": "GT_CORRELATION_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_MERGED_BY_MEMBER",
     "info": {
         "title": "Correlation Approved Merged Pull Requests per Member",
-        "description": "TPh.1 - Each developer should only merge a Pull Request if it is approved. (by Member, Weekly)",
+        "description": "Each developer should only merge a Pull Request if it is approved.",
         "example": "If a member merged 4 PRs and 3 had approved reviews, the value is (3/4)*100 = 75%"
     },
     "numericExpression": "(MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER/MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_MERGED_BY_MEMBER*100)",

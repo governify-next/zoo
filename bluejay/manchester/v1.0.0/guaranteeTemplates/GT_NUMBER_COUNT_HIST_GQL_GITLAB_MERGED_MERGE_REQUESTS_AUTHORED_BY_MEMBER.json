@@ -1,9 +1,9 @@
 {
-    "name": "NUMBER_MERGEDMERGEREQUEST_MEMBER",
+    "name": "GT_NUMBER_COUNT_HIST_GQL_GITLAB_MERGED_MERGE_REQUESTS_AUTHORED_BY_MEMBER",
     "info": {
-        "title": "TP4 - Number of Merge Requests Merged per Member",
-        "description": "Get at least one authored pull request merged each week. (by Member, Weekly)",
-        "example": "If a member authored 2 pull requests merged this week, even though they were opened earlier, the value is 2"
+        "title": "Number of Merge Requests Merged per Member",
+        "description": "Number of authored merge requests merged for each member.",
+        "example": "If a member authored 2 merge requests merged in the period, even though they were opened earlier, the value is 2"
     },
     "numericExpression": "MT_COUNT_HIST_GQL_GITLAB_MERGED_MERGE_REQUESTS_AUTHORED_BY_MEMBER",
     "comparator": null,

@@ -1,9 +1,9 @@
 {
-    "name": "NUMBER_COMMITS_MEMBER",
+    "name": "GT_NUMBER_COUNT_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",
     "info": {
-        "title": "TP1 - Number of Commits per Member",
-        "description": "Make at least one contribution commit each week. (by Member, Weekly)",
-        "example": "If a member made 3 commits this week, the value is 3"
+        "title": "Number of Commits per Member",
+        "description": "Number of contribution (non-merge) commits authored by each member.",
+        "example": "If a member made 3 commits in the period, the value is 3"
     },
     "numericExpression": "MT_COUNT_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",
     "comparator": null,

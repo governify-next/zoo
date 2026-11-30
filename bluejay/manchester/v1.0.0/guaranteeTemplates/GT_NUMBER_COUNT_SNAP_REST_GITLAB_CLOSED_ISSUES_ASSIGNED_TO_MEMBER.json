@@ -1,9 +1,9 @@
 {
-    "name": "NUMBER_CLOSEDITEMS_MEMBER",
+    "name": "GT_NUMBER_COUNT_SNAP_REST_GITLAB_CLOSED_ISSUES_ASSIGNED_TO_MEMBER",
     "info": {
-        "title": "TP6 - Number of Closed Items per Member",
-        "description": "Close at least one assigned item each week. (by Member, Weekly)",
-        "example": "If a member has 2 distinct assigned items closed this week, the value is 2"
+        "title": "Number of Closed Items per Member",
+        "description": "Number of assigned items closed for each member.",
+        "example": "If a member has 2 distinct assigned items closed in the period, the value is 2"
     },
     "numericExpression": "MT_COUNT_SNAP_REST_GITLAB_CLOSED_ISSUES_ASSIGNED_TO_MEMBER",
     "comparator": null,

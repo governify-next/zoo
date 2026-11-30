@@ -1,8 +1,8 @@
 {
-    "name": "CORRELATION_APPROVEDMERGEDPULLREQUEST_TOTALMERGEDPULLREQUEST_TEAM",
+    "name": "GT_CORRELATION_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS",
     "info": {
         "title": "Correlation Approved Merged Pull Requests by Team",
-        "description": "TPg - Each Pull Request should be approved before merging. (by Team, Weekly)",
+        "description": "Each Pull Request should be approved before merging.",
         "example": "If 6 out of 8 merged PRs have at least one approved review, the value is (6/8)*100 = 75%"
     },
     "numericExpression": "(MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE/MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS*100)",

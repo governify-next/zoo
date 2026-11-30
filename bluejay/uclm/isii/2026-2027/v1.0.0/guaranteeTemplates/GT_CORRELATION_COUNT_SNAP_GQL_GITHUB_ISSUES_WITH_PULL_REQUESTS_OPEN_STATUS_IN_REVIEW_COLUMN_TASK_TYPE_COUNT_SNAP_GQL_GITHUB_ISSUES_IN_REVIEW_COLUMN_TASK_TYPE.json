@@ -1,17 +1,17 @@
 {
-    "name": "CORRELATION_DONEISSUES_MERGEDPR",
+    "name": "GT_CORRELATION_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_OPEN_STATUS_IN_REVIEW_COLUMN_TASK_TYPE_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_REVIEW_COLUMN_TASK_TYPE",
     "info": {
-        "title": "Correlation Done Issues with Merged PR",
-        "description": "TPd - When an issue with the \"Task\" type is moved to Done, the Pull Request associated to the issue must be merged. (by Team, Hourly)",
-        "example": "If 3 out of 4 Done issues with the \"Task\" type have an associated merged PR, the value is (3/4)*100 = 75%"
+        "title": "Correlation In Review Issues with Open PR by Team",
+        "description": "When an issue with the \"Task\" type is moved to In Review, a Pull Request associated with that issue must be created.",
+        "example": "If 3 out of 4 In Review issues with the \"Task\" type have an associated open PR, the value is (3/4)*100 = 75%"
     },
-    "numericExpression": "(MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_DONE_COLUMN_TASK_TYPE/MT_COUNT_SNAP_GQL_GITHUB_ISSUES_DONE_COLUMN_TASK_TYPE*100)",
+    "numericExpression": "(MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_OPEN_STATUS_IN_REVIEW_COLUMN_TASK_TYPE/MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_REVIEW_COLUMN_TASK_TYPE*100)",
     "comparator": null,
     "threshold": null,
     "window": null,
     "metrics": [
         {
-            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_DONE_COLUMN_TASK_TYPE",
+            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_OPEN_STATUS_IN_REVIEW_COLUMN_TASK_TYPE",
             "metricConfig": {
                 "event": {
                     "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_BY_STATUS_BY_COLUMN_BY_TYPE",
@@ -30,7 +30,7 @@
             }
         },
         {
-            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_DONE_COLUMN_TASK_TYPE",
+            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_REVIEW_COLUMN_TASK_TYPE",
             "metricConfig": {
                 "event": {
                     "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_BY_COLUMN_ASSIGNED_TO_MEMBERS_BY_TYPE",

@@ -1,9 +1,9 @@
 {
-    "name": "NUMBER_MERGEREQUESTCOMMENTS_MEMBER",
+    "name": "GT_NUMBER_COUNT_HIST_GQL_GITLAB_MERGE_REQUEST_COMMENTS_AUTHORED_BY_MEMBER",
     "info": {
-        "title": "TP5.1 - Number of Comments Posted on Merge Requests per Member",
-        "description": "Post at least one comment on a merge request each week. Count by comment submission date and attribute to the comment author. Exclude system-generated notes. TP5 also requires TP5.2. (by Member, Weekly)",
-        "example": "If a member posted 3 comments on merge requests this week, the value is 3"
+        "title": "Number of Comments Posted on Merge Requests per Member",
+        "description": "Number of comments posted on merge requests by each member. Count by comment submission date and attribute to the comment author. Exclude system-generated notes.",
+        "example": "If a member posted 3 comments on merge requests in the period, the value is 3"
     },
     "numericExpression": "MT_COUNT_HIST_GQL_GITLAB_MERGE_REQUEST_COMMENTS_AUTHORED_BY_MEMBER",
     "comparator": null,

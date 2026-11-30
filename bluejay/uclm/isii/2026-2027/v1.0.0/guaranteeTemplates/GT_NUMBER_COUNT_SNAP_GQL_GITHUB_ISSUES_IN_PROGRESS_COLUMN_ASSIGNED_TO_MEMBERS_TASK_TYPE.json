@@ -1,8 +1,8 @@
 {
-    "name": "NUMBER_INPROGRESSISSUES_HOURLY_UNDER_1",
+    "name": "GT_NUMBER_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE",
     "info": {
         "title": "Number of In Progress Issues per Member",
-        "description": "TPe - Each developer should only be working on one issue with the \"Task\" type at a time. (by Member, Hourly)",
+        "description": "Number of issues with the \"Task\" type in In Progress assigned to each developer.",
         "example": "If a member has 2 issues with the \"Task\" type in In Progress, the value is 2"
     },
     "numericExpression": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE",

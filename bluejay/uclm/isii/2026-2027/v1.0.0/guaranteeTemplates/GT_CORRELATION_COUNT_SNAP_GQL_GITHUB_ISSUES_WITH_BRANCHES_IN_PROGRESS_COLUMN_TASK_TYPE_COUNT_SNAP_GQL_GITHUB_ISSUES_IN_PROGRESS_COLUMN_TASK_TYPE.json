@@ -1,8 +1,8 @@
 {
-    "name": "CORRELATION_INPROGRESSISSUES_NEWBRANCH",
+    "name": "GT_CORRELATION_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE",
     "info": {
-        "title": "Correlation In Progress Issues with New Branch",
-        "description": "TPa - When an issue with the \"Task\" type is moved to In Progress, a branch associated to this issue must be created. (by Team, Hourly)",
+        "title": "Correlation In Progress Issues with New Branch by Team",
+        "description": "When an issue with the \"Task\" type is moved to In Progress, a branch associated to this issue must be created.",
         "example": "If 4 out of 5 In Progress issues with the \"Task\" type have an associated branch, the value is (4/5)*100 = 80%"
     },
     "numericExpression": "(MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE/MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE*100)",

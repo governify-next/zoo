@@ -1,20 +1,20 @@
 {
-    "name": "CORRELATION_BRANCHESASSOCIATED_INPROGRESSISSUES",
+    "name": "GT_CORRELATION_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_DONE_COLUMN_TASK_TYPE_COUNT_SNAP_GQL_GITHUB_ISSUES_DONE_COLUMN_TASK_TYPE",
     "info": {
-        "title": "Correlation Branches Associated to In Progress Issues",
-        "description": "TPb - Each issue with the \"Task\" type in In Progress must have a different branch associated with it. (by Team, Hourly)",
-        "example": "If 3 unique branches are linked to 4 In Progress issues with the \"Task\" type, the value is (3/4)*100 = 75%"
+        "title": "Correlation Done Issues with Merged PR by Team",
+        "description": "When an issue with the \"Task\" type is moved to Done, the Pull Request associated to the issue must be merged.",
+        "example": "If 3 out of 4 Done issues with the \"Task\" type have an associated merged PR, the value is (3/4)*100 = 75%"
     },
-    "numericExpression": "(MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_DIFFERENT_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE/MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE*100)",
+    "numericExpression": "(MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_DONE_COLUMN_TASK_TYPE/MT_COUNT_SNAP_GQL_GITHUB_ISSUES_DONE_COLUMN_TASK_TYPE*100)",
     "comparator": null,
     "threshold": null,
     "window": null,
     "metrics": [
         {
-            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_DIFFERENT_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE",
+            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_DONE_COLUMN_TASK_TYPE",
             "metricConfig": {
                 "event": {
-                    "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_WITH_DIFFERENT_BRANCHES_BY_COLUMN_BY_TYPE",
+                    "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_BY_STATUS_BY_COLUMN_BY_TYPE",
                     "fetcherConfigs": [
                         {
                             "fetcherId": "FT_SNAP_GQL_GITHUB_PROJECTV2_ITEMS",
@@ -30,7 +30,7 @@
             }
         },
         {
-            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE",
+            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_DONE_COLUMN_TASK_TYPE",
             "metricConfig": {
                 "event": {
                     "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_BY_COLUMN_ASSIGNED_TO_MEMBERS_BY_TYPE",

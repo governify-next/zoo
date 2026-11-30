@@ -1,9 +1,9 @@
 {
-    "name": "NUMBER_DONEISSUES_WEEKLY_OVER_1",
+    "name": "GT_NUMBER_COUNT_SNAP_GQL_GITHUB_ISSUES_UPDATED_IN_PERIOD_DONE_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE",
     "info": {
-        "title": "Number of Done Issues per Member Weekly",
-        "description": "TPf - Each developer should be finishing at least one issue with the \"Task\" type per week. (by Member, Weekly)",
-        "example": "If a member completed 2 issues with the \"Task\" type this week, the value is 2"
+        "title": "Number of Done Issues per Member",
+        "description": "Number of issues with the \"Task\" type moved to Done during the period and assigned to each developer.",
+        "example": "If a member completed 2 issues with the \"Task\" type in the period, the value is 2"
     },
     "numericExpression": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_UPDATED_IN_PERIOD_DONE_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE",
     "comparator": null,
