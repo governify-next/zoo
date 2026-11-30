@@ -11,7 +11,12 @@
     "window": null,
     "metrics": [
         {
-            "metricName": "MT_COUNT_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",
+            "metricId": "MT_COUNT_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",
+            "info": {
+                "title": "Non-Merge Commits Authored by Member",
+                "description": "Number of commits authored by each member in the period, excluding merge commits.",
+                "example": "If a member authored 5 commits and 1 merge commit in the period, the value is 5"
+            },
             "metricConfig": {
                 "event": {
                     "eventId": "EV_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",

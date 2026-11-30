@@ -11,7 +11,12 @@
     "window": null,
     "metrics": [
         {
-            "metricName": "MT_COUNT_SNAP_REST_GITLAB_CLOSED_ISSUES_ASSIGNED_TO_MEMBER",
+            "metricId": "MT_COUNT_SNAP_REST_GITLAB_CLOSED_ISSUES_ASSIGNED_TO_MEMBER",
+            "info": {
+                "title": "Closed Issues Assigned to Member",
+                "description": "Number of closed issues assigned to each member.",
+                "example": "If a member has 3 closed issues assigned, the value is 3"
+            },
             "metricConfig": {
                 "event": {
                     "eventId": "EV_SNAP_REST_GITLAB_CLOSED_ISSUES_ASSIGNED_TO_MEMBER",

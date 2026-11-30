@@ -11,7 +11,12 @@
     "window": null,
     "metrics": [
         {
-            "metricName": "MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE",
+            "metricId": "MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE",
+            "info": {
+                "title": "Approved Merged Pull Requests",
+                "description": "Number of pull requests merged in the period with at least one approved review.",
+                "example": "If 6 of the 8 pull requests merged in the period have an approved review, the value is 6"
+            },
             "metricConfig": {
                 "event": {
                     "eventId": "EV_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_BY_STATE_MERGED_BY_MEMBER",
@@ -30,7 +35,12 @@
             }
         },
         {
-            "metricName": "MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS",
+            "metricId": "MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS",
+            "info": {
+                "title": "Merged Pull Requests",
+                "description": "Number of pull requests merged in the period.",
+                "example": "If 8 pull requests were merged in the period, the value is 8"
+            },
             "metricConfig": {
                 "event": {
                     "eventId": "EV_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_MERGED_BY_MEMBER",

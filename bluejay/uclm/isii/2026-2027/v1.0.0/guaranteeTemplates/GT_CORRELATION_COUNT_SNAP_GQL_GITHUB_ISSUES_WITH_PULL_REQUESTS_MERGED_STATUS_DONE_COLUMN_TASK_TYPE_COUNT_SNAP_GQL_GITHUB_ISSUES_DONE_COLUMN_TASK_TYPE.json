@@ -11,7 +11,12 @@
     "window": null,
     "metrics": [
         {
-            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_DONE_COLUMN_TASK_TYPE",
+            "metricId": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_DONE_COLUMN_TASK_TYPE",
+            "info": {
+                "title": "Done Task Issues with Merged Pull Requests",
+                "description": "Number of issues with the \"Task\" type in Done that have at least one merged pull request.",
+                "example": "If 5 of the 6 Done issues with the \"Task\" type have a merged pull request, the value is 5"
+            },
             "metricConfig": {
                 "event": {
                     "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_BY_STATUS_BY_COLUMN_BY_TYPE",
@@ -30,7 +35,12 @@
             }
         },
         {
-            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_DONE_COLUMN_TASK_TYPE",
+            "metricId": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_DONE_COLUMN_TASK_TYPE",
+            "info": {
+                "title": "Done Task Issues",
+                "description": "Number of issues with the \"Task\" type in Done.",
+                "example": "If the team has 6 issues with the \"Task\" type in Done, the value is 6"
+            },
             "metricConfig": {
                 "event": {
                     "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_BY_COLUMN_ASSIGNED_TO_MEMBERS_BY_TYPE",

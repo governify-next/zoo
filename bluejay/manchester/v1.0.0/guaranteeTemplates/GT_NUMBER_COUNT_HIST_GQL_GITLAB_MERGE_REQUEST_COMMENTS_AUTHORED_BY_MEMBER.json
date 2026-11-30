@@ -11,7 +11,12 @@
     "window": null,
     "metrics": [
         {
-            "metricName": "MT_COUNT_HIST_GQL_GITLAB_MERGE_REQUEST_COMMENTS_AUTHORED_BY_MEMBER",
+            "metricId": "MT_COUNT_HIST_GQL_GITLAB_MERGE_REQUEST_COMMENTS_AUTHORED_BY_MEMBER",
+            "info": {
+                "title": "Merge Request Comments Authored by Member",
+                "description": "Number of comments posted by each member on merge requests in the period.",
+                "example": "If a member posted 6 comments on merge requests in the period, the value is 6"
+            },
             "metricConfig": {
                 "event": {
                     "eventId": "EV_HIST_GQL_GITLAB_MERGE_REQUEST_COMMENTS_AUTHORED_BY_MEMBER",

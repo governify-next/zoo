@@ -11,7 +11,12 @@
     "window": null,
     "metrics": [
         {
-            "metricName": "MT_SUM_ADDITIONS_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",
+            "metricId": "MT_SUM_ADDITIONS_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",
+            "info": {
+                "title": "Lines Added in Non-Merge Commits Authored by Member",
+                "description": "Sum of the lines added in the non-merge commits authored by each member in the period.",
+                "example": "If a member added 10 and 5 lines in two commits in the period, the value is 15"
+            },
             "metricConfig": {
                 "event": {
                     "eventId": "EV_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",

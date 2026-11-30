@@ -11,7 +11,12 @@
     "window": null,
     "metrics": [
         {
-            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_UPDATED_IN_PERIOD_DONE_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE",
+            "metricId": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_UPDATED_IN_PERIOD_DONE_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE",
+            "info": {
+                "title": "Done Task Issues Updated in Period Assigned to Member",
+                "description": "Number of issues with the \"Task\" type in Done updated in the period and assigned to each member.",
+                "example": "If a member moved 3 issues with the \"Task\" type to Done in the period, the value is 3"
+            },
             "metricConfig": {
                 "event": {
                     "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_UPDATED_IN_PERIOD_BY_COLUMN_ASSIGNED_TO_MEMBERS_BY_TYPE",

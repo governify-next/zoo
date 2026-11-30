@@ -11,7 +11,12 @@
     "window": null,
     "metrics": [
         {
-            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE",
+            "metricId": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE",
+            "info": {
+                "title": "In Progress Task Issues with Branches",
+                "description": "Number of issues with the \"Task\" type in In Progress that have at least one associated branch.",
+                "example": "If 4 of the 5 In Progress issues with the \"Task\" type have an associated branch, the value is 4"
+            },
             "metricConfig": {
                 "event": {
                     "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_WITH_BRANCHES_BY_COLUMN_BY_TYPE",
@@ -30,7 +35,12 @@
             }
         },
         {
-            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE",
+            "metricId": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE",
+            "info": {
+                "title": "In Progress Task Issues",
+                "description": "Number of issues with the \"Task\" type in In Progress.",
+                "example": "If the team has 5 issues with the \"Task\" type in In Progress, the value is 5"
+            },
             "metricConfig": {
                 "event": {
                     "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_BY_COLUMN_ASSIGNED_TO_MEMBERS_BY_TYPE",

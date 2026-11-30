@@ -11,7 +11,12 @@
     "window": null,
     "metrics": [
         {
-            "metricName": "MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER",
+            "metricId": "MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER",
+            "info": {
+                "title": "Approved Pull Requests Merged by Member",
+                "description": "Number of pull requests merged by each member in the period with at least one approved review.",
+                "example": "If a member merged 4 pull requests in the period and 3 have an approved review, the value is 3"
+            },
             "metricConfig": {
                 "event": {
                     "eventId": "EV_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_BY_STATE_MERGED_BY_MEMBER",
