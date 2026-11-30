@@ -1,0 +1,173 @@
+{
+    "name": "tpa-US-PSG2-2025-2026-v1-0-0",
+    "displayName": "TPA US PSG2 2025-2026 v1.0.0",
+    "description": "US PSG2 team practices: 11 ZenHub and GitHub guarantees and 15 unique metrics for issues, branches, pull requests and reviews.",
+    "isPublic": true,
+    "guarantees": [
+        {
+            "guaranteeTemplateName": "GT_CORRELATION_COUNT_SNAP_GQL_ZENHUB_SNAP_GQL_GITHUB_ISSUES_WITH_BRANCHES_IN_PROGRESS_COLUMN_COUNT_SNAP_GQL_ZENHUB_ISSUES_IN_PROGRESS_COLUMN",
+            "comparator": ">=",
+            "threshold": 75,
+            "window": {
+                "period": [
+                    {
+                        "unit": "hour",
+                        "value": 1
+                    }
+                ],
+                "anchorDate": "2024-01-01T00:00:00.000Z"
+            },
+            "evolutiveWindow": null
+        },
+        {
+            "guaranteeTemplateName": "GT_CORRELATION_COUNT_SNAP_GQL_ZENHUB_SNAP_GQL_GITHUB_ISSUES_WITH_DIFFERENT_BRANCHES_IN_PROGRESS_COLUMN_COUNT_SNAP_GQL_ZENHUB_ISSUES_IN_PROGRESS_COLUMN",
+            "comparator": ">=",
+            "threshold": 75,
+            "window": {
+                "period": [
+                    {
+                        "unit": "hour",
+                        "value": 1
+                    }
+                ],
+                "anchorDate": "2024-01-01T00:00:00.000Z"
+            },
+            "evolutiveWindow": null
+        },
+        {
+            "guaranteeTemplateName": "GT_CORRELATION_COUNT_SNAP_GQL_ZENHUB_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_OPEN_STATUS_IN_REVIEW_COLUMN_COUNT_SNAP_GQL_ZENHUB_ISSUES_IN_REVIEW_COLUMN",
+            "comparator": ">=",
+            "threshold": 75,
+            "window": {
+                "period": [
+                    {
+                        "unit": "hour",
+                        "value": 1
+                    }
+                ],
+                "anchorDate": "2024-01-01T00:00:00.000Z"
+            },
+            "evolutiveWindow": null
+        },
+        {
+            "guaranteeTemplateName": "GT_CORRELATION_COUNT_SNAP_GQL_ZENHUB_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_CLOSED_DONE_COLUMN_COUNT_SNAP_GQL_ZENHUB_ISSUES_CLOSED_DONE_COLUMN",
+            "comparator": ">=",
+            "threshold": 75,
+            "window": {
+                "period": [
+                    {
+                        "unit": "hour",
+                        "value": 1
+                    }
+                ],
+                "anchorDate": "2024-01-01T00:00:00.000Z"
+            },
+            "evolutiveWindow": null
+        },
+        {
+            "guaranteeTemplateName": "GT_NUMBER_COUNT_SNAP_GQL_ZENHUB_ISSUES_IN_PROGRESS_COLUMN_ASSIGNED_TO_MEMBER",
+            "comparator": "<=",
+            "threshold": 1,
+            "window": {
+                "period": [
+                    {
+                        "unit": "hour",
+                        "value": 1
+                    }
+                ],
+                "anchorDate": "2024-01-01T00:00:00.000Z"
+            },
+            "evolutiveWindow": null
+        },
+        {
+            "guaranteeTemplateName": "GT_NUMBER_COUNT_SNAP_GQL_ZENHUB_ISSUES_UPDATED_IN_PERIOD_CLOSED_DONE_COLUMN_ASSIGNED_TO_MEMBER",
+            "comparator": ">=",
+            "threshold": 1,
+            "window": {
+                "period": [
+                    {
+                        "unit": "week",
+                        "value": 1
+                    }
+                ],
+                "anchorDate": "2024-01-01T00:00:00.000Z"
+            },
+            "evolutiveWindow": null
+        },
+        {
+            "guaranteeTemplateName": "GT_CORRELATION_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS",
+            "comparator": ">=",
+            "threshold": 75,
+            "window": {
+                "period": [
+                    {
+                        "unit": "week",
+                        "value": 1
+                    }
+                ],
+                "anchorDate": "2024-01-01T00:00:00.000Z"
+            },
+            "evolutiveWindow": null
+        },
+        {
+            "guaranteeTemplateName": "GT_CORRELATION_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_MERGED_BY_MEMBER",
+            "comparator": ">=",
+            "threshold": 75,
+            "window": {
+                "period": [
+                    {
+                        "unit": "week",
+                        "value": 1
+                    }
+                ],
+                "anchorDate": "2024-01-01T00:00:00.000Z"
+            },
+            "evolutiveWindow": null
+        },
+        {
+            "guaranteeTemplateName": "GT_NUMBER_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER",
+            "comparator": ">=",
+            "threshold": 1,
+            "window": {
+                "period": [
+                    {
+                        "unit": "week",
+                        "value": 1
+                    }
+                ],
+                "anchorDate": "2024-01-01T00:00:00.000Z"
+            },
+            "evolutiveWindow": null
+        },
+        {
+            "guaranteeTemplateName": "GT_CORRELATION_COUNT_HIST_GQL_GITHUB_REVIEWABLE_PULL_REQUESTS_COMMENTED_OR_REVIEWED_BY_MEMBER_COUNT_HIST_GQL_GITHUB_REVIEWABLE_PULL_REQUESTS_NOT_AUTHORED_BY_MEMBER",
+            "comparator": ">=",
+            "threshold": 20,
+            "window": {
+                "period": [
+                    {
+                        "unit": "week",
+                        "value": 1
+                    }
+                ],
+                "anchorDate": "2024-01-01T00:00:00.000Z"
+            },
+            "evolutiveWindow": null
+        },
+        {
+            "guaranteeTemplateName": "GT_NUMBER_COUNT_HIST_GQL_GITHUB_REVIEWABLE_PULL_REQUESTS_COMMENTED_OR_REVIEWED_BY_MEMBER",
+            "comparator": ">=",
+            "threshold": 1,
+            "window": {
+                "period": [
+                    {
+                        "unit": "week",
+                        "value": 1
+                    }
+                ],
+                "anchorDate": "2024-01-01T00:00:00.000Z"
+            },
+            "evolutiveWindow": null
+        }
+    ]
+}

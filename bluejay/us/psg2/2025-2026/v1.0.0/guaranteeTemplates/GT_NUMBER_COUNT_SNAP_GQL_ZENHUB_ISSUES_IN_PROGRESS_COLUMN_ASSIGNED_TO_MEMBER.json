@@ -1,0 +1,38 @@
+{
+    "name": "GT_NUMBER_COUNT_SNAP_GQL_ZENHUB_ISSUES_IN_PROGRESS_COLUMN_ASSIGNED_TO_MEMBER",
+    "info": {
+        "title": "Number of In Progress Issues Assigned per Member",
+        "description": "Number of issues in In Progress assigned to each developer.",
+        "example": "If alice has 2 In Progress issues assigned (#1 and #2), the value is 2"
+    },
+    "numericExpression": "MT_COUNT_SNAP_GQL_ZENHUB_ISSUES_IN_PROGRESS_COLUMN_ASSIGNED_TO_MEMBER",
+    "comparator": null,
+    "threshold": null,
+    "window": null,
+    "metrics": [
+        {
+            "metricName": "MT_COUNT_SNAP_GQL_ZENHUB_ISSUES_IN_PROGRESS_COLUMN_ASSIGNED_TO_MEMBER",
+            "info": {
+                "title": "Count of In Progress Issues Assigned per Member",
+                "description": "Number of issues in In Progress assigned to each member.",
+                "example": "If columns is [\"In Progress\"] and username is \"alice\", from #1 and #2 (In Progress, alice), #3 (Done, alice) and #4 (In Progress, bob) the event returns #1 and #2, so the value is 2"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_SNAP_GQL_ZENHUB_ISSUES_BY_COLUMN_CREATED_AFTER_DATE_ASSIGNED_TO_MEMBER",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_SNAP_GQL_ZENHUB_ISSUES",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        }
+    ]
+}

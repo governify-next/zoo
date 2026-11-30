@@ -1,0 +1,66 @@
+{
+    "name": "GT_CORRELATION_COUNT_SNAP_GQL_ZENHUB_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_OPEN_STATUS_IN_REVIEW_COLUMN_COUNT_SNAP_GQL_ZENHUB_ISSUES_IN_REVIEW_COLUMN",
+    "info": {
+        "title": "Percentage of In Review Issues with Open Pull Requests by Team",
+        "description": "When an issue is moved to In Review, a Pull Request associated with that issue must be created.",
+        "example": "If, of the 4 In Review issues (#1, #2, #3 and #4), 2 have an open pull request (#1 and #2), the value is (2/4)*100 = 50%"
+    },
+    "numericExpression": "(MT_COUNT_SNAP_GQL_ZENHUB_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_OPEN_STATUS_IN_REVIEW_COLUMN/MT_COUNT_SNAP_GQL_ZENHUB_ISSUES_IN_REVIEW_COLUMN*100)",
+    "comparator": null,
+    "threshold": null,
+    "window": null,
+    "metrics": [
+        {
+            "metricName": "MT_COUNT_SNAP_GQL_ZENHUB_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_OPEN_STATUS_IN_REVIEW_COLUMN",
+            "info": {
+                "title": "Count of In Review Issues with Open Pull Requests",
+                "description": "Number of issues in In Review that have at least one open pull request.",
+                "example": "If columns is [\"In Review\"] and status is \"OPEN\", from #1 and #2 (In Review, open PR), #3 and #4 (In Review, merged PR) and #5 (Done, open PR) the event returns #1 and #2, so the value is 2"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_SNAP_GQL_ZENHUB_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_BY_STATUS_BY_COLUMN_CREATED_AFTER_DATE",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_SNAP_GQL_ZENHUB_ISSUES",
+                            "fetcherConfig": null
+                        },
+                        {
+                            "fetcherId": "FT_SNAP_GQL_GITHUB_ISSUES",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        },
+        {
+            "metricName": "MT_COUNT_SNAP_GQL_ZENHUB_ISSUES_IN_REVIEW_COLUMN",
+            "info": {
+                "title": "Count of In Review Issues",
+                "description": "Number of issues in In Review.",
+                "example": "If columns is [\"In Review\"], from #1 and #2 (In Review, alice), #3 and #4 (In Review, bob) and #5 (Done, alice) the event returns #1, #2, #3 and #4, so the value is 4"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_SNAP_GQL_ZENHUB_ISSUES_BY_COLUMN_CREATED_AFTER_DATE_ASSIGNED_TO_MEMBER",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_SNAP_GQL_ZENHUB_ISSUES",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        }
+    ]
+}

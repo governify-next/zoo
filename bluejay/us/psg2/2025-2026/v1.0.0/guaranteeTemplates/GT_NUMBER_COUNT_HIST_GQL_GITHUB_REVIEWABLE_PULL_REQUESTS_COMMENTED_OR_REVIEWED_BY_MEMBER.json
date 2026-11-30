@@ -1,0 +1,38 @@
+{
+    "name": "GT_NUMBER_COUNT_HIST_GQL_GITHUB_REVIEWABLE_PULL_REQUESTS_COMMENTED_OR_REVIEWED_BY_MEMBER",
+    "info": {
+        "title": "Number of Reviewable Pull Requests Commented or Reviewed per Member",
+        "description": "Number of Pull Requests opened by other teammates that each developer commented on or reviewed.",
+        "example": "If alice commented on or reviewed 2 pull requests from others in the period (#1 and #2), the value is 2"
+    },
+    "numericExpression": "MT_COUNT_HIST_GQL_GITHUB_REVIEWABLE_PULL_REQUESTS_COMMENTED_OR_REVIEWED_BY_MEMBER",
+    "comparator": null,
+    "threshold": null,
+    "window": null,
+    "metrics": [
+        {
+            "metricName": "MT_COUNT_HIST_GQL_GITHUB_REVIEWABLE_PULL_REQUESTS_COMMENTED_OR_REVIEWED_BY_MEMBER",
+            "info": {
+                "title": "Count of Reviewable Pull Requests Commented or Reviewed per Member",
+                "description": "Number of pull requests not authored by each member, open at some point in the period, that the member commented on or reviewed with text in the period.",
+                "example": "With a weekly window, if username is \"alice\", from #1 (by bob, commented by alice this week), #2 (by carol, reviewed with text by alice this week), #3 (by bob, approved by alice without text), #4 (by bob, commented by alice last week) and #5 (by alice, commented by alice) the event returns #1 and #2, so the value is 2"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_HIST_GQL_GITHUB_REVIEWABLE_PULL_REQUESTS_COMMENTED_OR_REVIEWED_BY_MEMBER",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_HIST_GQL_GITHUB_PULL_REQUESTS",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        }
+    ]
+}
