@@ -5,7 +5,7 @@
     "isPublic": true,
     "guarantees": [
         {
-            "guaranteeTemplateName": "CORRELATION_INPROGRESSISSUES_NEWBRANCH",
+            "guaranteeTemplateName": "GT_CORRELATION_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE",
             "comparator": ">=",
             "threshold": 75,
             "window": {
@@ -20,7 +20,7 @@
             "evolutiveWindow": null
         },
         {
-            "guaranteeTemplateName": "CORRELATION_BRANCHESASSOCIATED_INPROGRESSISSUES",
+            "guaranteeTemplateName": "GT_CORRELATION_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_DIFFERENT_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE",
             "comparator": ">=",
             "threshold": 75,
             "window": {
@@ -35,7 +35,7 @@
             "evolutiveWindow": null
         },
         {
-            "guaranteeTemplateName": "CORRELATION_INREVIEWISSUES_OPENPR",
+            "guaranteeTemplateName": "GT_CORRELATION_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_OPEN_STATUS_IN_REVIEW_COLUMN_TASK_TYPE_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_REVIEW_COLUMN_TASK_TYPE",
             "comparator": ">=",
             "threshold": 75,
             "window": {
@@ -50,7 +50,7 @@
             "evolutiveWindow": null
         },
         {
-            "guaranteeTemplateName": "CORRELATION_DONEISSUES_MERGEDPR",
+            "guaranteeTemplateName": "GT_CORRELATION_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_DONE_COLUMN_TASK_TYPE_COUNT_SNAP_GQL_GITHUB_ISSUES_DONE_COLUMN_TASK_TYPE",
             "comparator": ">=",
             "threshold": 75,
             "window": {
@@ -65,7 +65,7 @@
             "evolutiveWindow": null
         },
         {
-            "guaranteeTemplateName": "NUMBER_INPROGRESSISSUES_HOURLY_UNDER_1",
+            "guaranteeTemplateName": "GT_NUMBER_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE",
             "comparator": "<=",
             "threshold": 1,
             "window": {
@@ -80,7 +80,7 @@
             "evolutiveWindow": null
         },
         {
-            "guaranteeTemplateName": "NUMBER_DONEISSUES_WEEKLY_OVER_1",
+            "guaranteeTemplateName": "GT_NUMBER_COUNT_SNAP_GQL_GITHUB_ISSUES_UPDATED_IN_PERIOD_DONE_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE",
             "comparator": ">=",
             "threshold": 1,
             "window": {
@@ -103,7 +103,7 @@
             }
         },
         {
-            "guaranteeTemplateName": "CORRELATION_APPROVEDMERGEDPULLREQUEST_TOTALMERGEDPULLREQUEST_TEAM",
+            "guaranteeTemplateName": "GT_CORRELATION_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS",
             "comparator": ">=",
             "threshold": 75,
             "window": {
@@ -126,7 +126,7 @@
             }
         },
         {
-            "guaranteeTemplateName": "CORRELATION_APPROVEDMERGEDPULLREQUEST_TOTALMERGEDPULLREQUEST_MEMBER",
+            "guaranteeTemplateName": "GT_CORRELATION_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_MERGED_BY_MEMBER",
             "comparator": ">=",
             "threshold": 75,
             "window": {
@@ -149,7 +149,7 @@
             }
         },
         {
-            "guaranteeTemplateName": "NUMBER_APPROVEDMERGEDPULLREQUEST_MEMBER",
+            "guaranteeTemplateName": "GT_NUMBER_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER",
             "comparator": ">=",
             "threshold": 1,
             "window": {

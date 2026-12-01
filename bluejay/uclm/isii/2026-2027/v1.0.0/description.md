@@ -46,7 +46,7 @@ This document provides a detailed explanation on how to correctly interpret the 
 
 | Specification |                                          |
 | :------------ | :--------------------------------------- |
-| **Guarantee** | `CORRELATION_INPROGRESSISSUES_NEWBRANCH` |
+| **Guarantee** | `GT_CORRELATION_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE` |
 | **Scope**     | Team                                     |
 | **Period**    | Hourly                                   |
 
@@ -61,14 +61,14 @@ This document provides a detailed explanation on how to correctly interpret the 
 
 |                                        Objective                                        |
 | :-------------------------------------------------------------------------------------: |
-| `COUNT_INPROGRESS_ISSUES_WITH_ASSOCIATED_BRANCHES / COUNT_INPROGRESS_ISSUES × 100 ≥ 75` |
+| `MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE / MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE × 100 ≥ 75` |
 
 </div>
 
 **Where:**
 
-- **COUNT_INPROGRESS_ISSUES_WITH_ASSOCIATED_BRANCHES**: Number of in progress issues with the "Task" type and associated branches.
-- **COUNT_INPROGRESS_ISSUES**: Number of in progress issues with the "Task" type.
+- **MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE**: Number of in progress issues with the "Task" type and associated branches.
+- **MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE**: Number of in progress issues with the "Task" type.
 
 ### Workflow example
 
@@ -97,7 +97,7 @@ Since 80% ≥ 75%, compliance is satisfied.
 
 | Specification |                                                   |
 | :------------ | :------------------------------------------------ |
-| **Guarantee** | `CORRELATION_BRANCHESASSOCIATED_INPROGRESSISSUES` |
+| **Guarantee** | `GT_CORRELATION_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_DIFFERENT_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE` |
 | **Scope**     | Team                                              |
 | **Period**    | Hourly                                            |
 
@@ -112,14 +112,14 @@ Since 80% ≥ 75%, compliance is satisfied.
 
 |                                       Objective                                       |
 | :-----------------------------------------------------------------------------------: |
-| `COUNT_BRANCHES_ASSOCIATED_TO_INPROGRESS_ISSUES / COUNT_INPROGRESS_ISSUES × 100 ≥ 75` |
+| `MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_DIFFERENT_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE / MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE × 100 ≥ 75` |
 
 </div>
 
 **Where:**
 
-- **COUNT_BRANCHES_ASSOCIATED_TO_INPROGRESS_ISSUES**: Number of different branches associated to "In Progress" issues with the "Task" type.
-- **COUNT_INPROGRESS_ISSUES**: Number of "In Progress" issues with the "Task" type.
+- **MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_DIFFERENT_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE**: Number of different branches associated to "In Progress" issues with the "Task" type.
+- **MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE**: Number of "In Progress" issues with the "Task" type.
 
 ### Workflow example
 
@@ -148,7 +148,7 @@ Since 75% ≥ 75%, compliance is satisfied.
 
 | Specification |                                     |
 | :------------ | :---------------------------------- |
-| **Guarantee** | `CORRELATION_INREVIEWISSUES_OPENPR` |
+| **Guarantee** | `GT_CORRELATION_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_OPEN_STATUS_IN_REVIEW_COLUMN_TASK_TYPE_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_REVIEW_COLUMN_TASK_TYPE` |
 | **Scope**     | Team                                |
 | **Period**    | Hourly                              |
 
@@ -164,15 +164,15 @@ Since 75% ≥ 75%, compliance is satisfied.
 
 |                                     Objective                                      |
 | :--------------------------------------------------------------------------------: |
-| `COUNT_INREVIEW_ISSUES_WITH_ASSOCIATED_OPEN_PR / COUNT_INREVIEW_ISSUES × 100 ≥ 75` |
+| `MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_OPEN_STATUS_IN_REVIEW_COLUMN_TASK_TYPE / MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_REVIEW_COLUMN_TASK_TYPE × 100 ≥ 75` |
 
 </div>
 
 **Where:**
 
-- **COUNT_INREVIEW_ISSUES_WITH_ASSOCIATED_OPEN_PR**: Number of "In Review" issues with the "Task" type and associated open pull request.
+- **MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_OPEN_STATUS_IN_REVIEW_COLUMN_TASK_TYPE**: Number of "In Review" issues with the "Task" type and associated open pull request.
 
-- **COUNT_INREVIEW_ISSUES**: Number of "In Review" issues with the "Task" type.
+- **MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_REVIEW_COLUMN_TASK_TYPE**: Number of "In Review" issues with the "Task" type.
 
 ### Workflow example
 
@@ -202,7 +202,7 @@ Since 75% ≥ 75%, compliance is satisfied.
 
 | Specification |                                   |
 | :------------ | :-------------------------------- |
-| **Guarantee** | `CORRELATION_DONEISSUES_MERGEDPR` |
+| **Guarantee** | `GT_CORRELATION_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_DONE_COLUMN_TASK_TYPE_COUNT_SNAP_GQL_GITHUB_ISSUES_DONE_COLUMN_TASK_TYPE` |
 | **Scope**     | Team                              |
 | **Period**    | Hourly                            |
 
@@ -217,15 +217,15 @@ Since 75% ≥ 75%, compliance is satisfied.
 
 |                                  Objective                                   |
 | :--------------------------------------------------------------------------: |
-| `COUNT_DONE_ISSUES_WITH_ASSOCIATED_CLOSED_PR / COUNT_DONE_ISSUES × 100 ≥ 75` |
+| `MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_DONE_COLUMN_TASK_TYPE / MT_COUNT_SNAP_GQL_GITHUB_ISSUES_DONE_COLUMN_TASK_TYPE × 100 ≥ 75` |
 
 </div>
 
 **Where:**
 
-- **COUNT_DONE_ISSUES_WITH_ASSOCIATED_CLOSED_PR**: Number of "Done" issues with the "Task" type and associated merged pull request.
+- **MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_DONE_COLUMN_TASK_TYPE**: Number of "Done" issues with the "Task" type and associated merged pull request.
 
-- **COUNT_DONE_ISSUES**: Number of "Done" issues with the "Task" type.
+- **MT_COUNT_SNAP_GQL_GITHUB_ISSUES_DONE_COLUMN_TASK_TYPE**: Number of "Done" issues with the "Task" type.
 
 ### Workflow example
 
@@ -254,7 +254,7 @@ Since 75% ≥ 75%, compliance is satisfied.
 
 | Specification |                                          |
 | :------------ | :--------------------------------------- |
-| **Guarantee** | `NUMBER_INPROGRESSISSUES_HOURLY_UNDER_1` |
+| **Guarantee** | `GT_NUMBER_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE` |
 | **Scope**     | Member                                   |
 | **Period**    | Hourly                                   |
 
@@ -268,13 +268,13 @@ Since 75% ≥ 75%, compliance is satisfied.
 
 |              Objective              |
 | :---------------------------------: |
-| `COUNT_INPROGRESSISSUES_MEMBER ≤ 1` |
+| `MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE ≤ 1` |
 
 </div>
 
 **Where:**
 
-- **COUNT_INPROGRESSISSUES_MEMBER**: Number of issues in the “In Progress” column with the "Task" type by member.
+- **MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE**: Number of issues in the “In Progress” column with the "Task" type by member.
 
 ### Workflow example
 
@@ -296,7 +296,7 @@ If Alexander has **2** "In Progress" issues with the "Task" type, the value is *
 
 | Specification |                                   |
 | :------------ | :-------------------------------- |
-| **Guarantee** | `NUMBER_DONEISSUES_WEEKLY_OVER_1` |
+| **Guarantee** | `GT_NUMBER_COUNT_SNAP_GQL_GITHUB_ISSUES_UPDATED_IN_PERIOD_DONE_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE` |
 | **Scope**     | Member                            |
 | **Period**    | Weekly                            |
 
@@ -310,13 +310,13 @@ If Alexander has **2** "In Progress" issues with the "Task" type, the value is *
 
 |           Objective           |
 | :---------------------------: |
-| `COUNT_DONEISSUES_MEMBER ≥ 1` |
+| `MT_COUNT_SNAP_GQL_GITHUB_ISSUES_UPDATED_IN_PERIOD_DONE_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE ≥ 1` |
 
 </div>
 
 **Where:**
 
-- **COUNT_DONEISSUES_MEMBER**: Number of "Done" issues with the "Task" type by member in the last week.
+- **MT_COUNT_SNAP_GQL_GITHUB_ISSUES_UPDATED_IN_PERIOD_DONE_COLUMN_ASSIGNED_TO_MEMBERS_TASK_TYPE**: Number of "Done" issues with the "Task" type by member in the last week.
 
 ### Workflow example
 
@@ -337,7 +337,7 @@ If Paul completed **2** "Done" issues with the "Task" type this week, the value 
 
 | Specification |                                                                     |
 | :------------ | :------------------------------------------------------------------ |
-| **Guarantee** | `CORRELATION_APPROVEDMERGEDPULLREQUEST_TOTALMERGEDPULLREQUEST_TEAM` |
+| **Guarantee** | `GT_CORRELATION_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS` |
 | **Scope**     | Team                                                                |
 | **Period**    | Weekly                                                              |
 
@@ -353,14 +353,14 @@ If Paul completed **2** "Done" issues with the "Task" type this week, the value 
 
 |                                   Objective                                    |
 | :----------------------------------------------------------------------------: |
-| `COUNT_MERGED_PR_WITH_POSITIVE_REVIEWS_TEAM / COUNT_PR_MERGED_TEAM × 100 ≥ 75` |
+| `MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE / MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS × 100 ≥ 75` |
 
 </div>
 
 **Where:**
 
-- **COUNT_MERGED_PR_WITH_POSITIVE_REVIEWS_TEAM**: Number of merged pull requests with at least one positive review by the team in the last week.
-- **COUNT_PR_MERGED_TEAM**: Number of merged pull requests by the team in the last week.
+- **MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE**: Number of merged pull requests with at least one positive review by the team in the last week.
+- **MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS**: Number of merged pull requests by the team in the last week.
 
 ### Workflow example
 
@@ -390,7 +390,7 @@ Since 75% ≥ 75%, compliance is satisfied.
 
 | Specification |                                                                       |
 | :------------ | :-------------------------------------------------------------------- |
-| **Guarantee** | `CORRELATION_APPROVEDMERGEDPULLREQUEST_TOTALMERGEDPULLREQUEST_MEMBER` |
+| **Guarantee** | `GT_CORRELATION_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_MERGED_BY_MEMBER` |
 | **Scope**     | Member                                                                |
 | **Period**    | Weekly                                                                |
 
@@ -406,14 +406,14 @@ Since 75% ≥ 75%, compliance is satisfied.
 
 |                                     Objective                                      |
 | :--------------------------------------------------------------------------------: |
-| `COUNT_MERGED_PR_WITH_POSITIVE_REVIEWS_MEMBER / COUNT_PR_MERGED_MEMBER × 100 ≥ 75` |
+| `MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER / MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_MERGED_BY_MEMBER × 100 ≥ 75` |
 
 </div>
 
 **Where:**
 
-- **COUNT_MERGED_PR_WITH_POSITIVE_REVIEWS_MEMBER**: Number of merged pull requests by member with at least one positive review during the last week.
-- **COUNT_PR_MERGED_MEMBER**: Number of merged pull requests by the same member during the last week.
+- **MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER**: Number of merged pull requests by member with at least one positive review during the last week.
+- **MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_MERGED_BY_MEMBER**: Number of merged pull requests by the same member during the last week.
 
 ### Workflow example
 
@@ -443,7 +443,7 @@ Since 75% ≥ 75%, compliance is satisfied.
 
 | Specification |                                           |
 | :------------ | :---------------------------------------- |
-| **Guarantee** | `NUMBER_APPROVEDMERGEDPULLREQUEST_MEMBER` |
+| **Guarantee** | `GT_NUMBER_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER` |
 | **Scope**     | Member                                    |
 | **Period**    | Weekly                                    |
 
@@ -459,13 +459,13 @@ Since 75% ≥ 75%, compliance is satisfied.
 
 |                     Objective                      |
 | :------------------------------------------------: |
-| `COUNT_MERGED_PR_WITH_POSITIVE_REVIEWS_MEMBER ≥ 1` |
+| `MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER ≥ 1` |
 
 </div>
 
 **Where:**
 
-- **COUNT_MERGED_PR_WITH_POSITIVE_REVIEWS_MEMBER**: Number of merged pull requests by member with at least one positive review during the last week.
+- **MT_COUNT_HIST_GQL_GITHUB_MERGED_PULL_REQUESTS_WITH_REVIEWS_APPROVED_STATE_MERGED_BY_MEMBER**: Number of merged pull requests by member with at least one positive review during the last week.
 
 ### Workflow example
 

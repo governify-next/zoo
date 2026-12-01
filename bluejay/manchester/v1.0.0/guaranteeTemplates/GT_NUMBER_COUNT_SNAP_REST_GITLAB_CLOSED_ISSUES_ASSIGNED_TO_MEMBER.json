@@ -1,0 +1,38 @@
+{
+  "name": "GT_NUMBER_COUNT_SNAP_REST_GITLAB_CLOSED_ISSUES_ASSIGNED_TO_MEMBER",
+  "info": {
+    "title": "Number of Closed Issues Assigned per Member",
+    "description": "Number of assigned items closed for each member.",
+    "example": "If 2 issues assigned to alice were closed in the period (#1 and #2), the value is 2"
+  },
+  "numericExpression": "MT_COUNT_SNAP_REST_GITLAB_CLOSED_ISSUES_ASSIGNED_TO_MEMBER",
+  "comparator": null,
+  "threshold": null,
+  "window": null,
+  "metrics": [
+    {
+      "metricName": "MT_COUNT_SNAP_REST_GITLAB_CLOSED_ISSUES_ASSIGNED_TO_MEMBER",
+      "info": {
+        "title": "Count of Closed Issues Assigned per Member",
+        "description": "Number of closed issues in the period and assigned to each member.",
+        "example": "With a weekly window, if username is \"alice\", from #1 (assigned to alice, closed by bob this week), #2 (assigned to alice, closed this week), #3 (assigned to alice, open) and #4 (assigned to bob, closed this week) the event returns #1 and #2, so the value is 2"
+      },
+      "metricConfig": {
+        "event": {
+          "eventId": "EV_SNAP_REST_GITLAB_CLOSED_ISSUES_ASSIGNED_TO_MEMBER",
+          "fetcherConfigs": [
+            {
+              "fetcherId": "FT_SNAP_REST_GITLAB_ISSUES",
+              "fetcherConfig": null
+            }
+          ],
+          "processConfig": null
+        },
+        "aggregation": {
+          "aggregatorType": "count",
+          "aggregatorConfig": {}
+        }
+      }
+    }
+  ]
+}

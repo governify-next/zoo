@@ -1,0 +1,38 @@
+{
+    "name": "GT_NUMBER_COUNT_SNAP_GQL_ZENHUB_ISSUES_UPDATED_IN_PERIOD_CLOSED_DONE_COLUMN_ASSIGNED_TO_MEMBER",
+    "info": {
+        "title": "Number of Closed and Done Issues Updated in Period Assigned per Member",
+        "description": "Number of issues moved to Closed or Done during the period and assigned to each developer.",
+        "example": "If alice has 2 Closed or Done issues assigned and updated in the period (#1 and #2), the value is 2"
+    },
+    "numericExpression": "MT_COUNT_SNAP_GQL_ZENHUB_ISSUES_UPDATED_IN_PERIOD_CLOSED_DONE_COLUMN_ASSIGNED_TO_MEMBER",
+    "comparator": null,
+    "threshold": null,
+    "window": null,
+    "metrics": [
+        {
+            "metricName": "MT_COUNT_SNAP_GQL_ZENHUB_ISSUES_UPDATED_IN_PERIOD_CLOSED_DONE_COLUMN_ASSIGNED_TO_MEMBER",
+            "info": {
+                "title": "Count of Closed and Done Issues Updated in Period Assigned per Member",
+                "description": "Number of issues in Closed or Done updated in the period and assigned to each member.",
+                "example": "With a weekly window, if columns is [\"Closed\", \"Done\"] and username is \"alice\", from #1 (Closed, alice, updated this week), #2 (Done, alice, updated this week), #3 (Done, alice, updated last week) and #4 (Done, bob, updated this week) the event returns #1 and #2, so the value is 2"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_SNAP_GQL_ZENHUB_ISSUES_UPDATED_IN_PERIOD_BY_COLUMN_ASSIGNED_TO_MEMBER",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_SNAP_GQL_ZENHUB_ISSUES",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        }
+    ]
+}

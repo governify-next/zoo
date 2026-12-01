@@ -1,0 +1,62 @@
+{
+    "name": "GT_CORRELATION_COUNT_HIST_GQL_GITHUB_REVIEWABLE_PULL_REQUESTS_COMMENTED_OR_REVIEWED_BY_MEMBER_COUNT_HIST_GQL_GITHUB_REVIEWABLE_PULL_REQUESTS_NOT_AUTHORED_BY_MEMBER",
+    "info": {
+        "title": "Percentage of Reviewable Pull Requests Commented or Reviewed per Member",
+        "description": "Each developer should comment on or review the Pull Requests opened by other teammates.",
+        "example": "If, of the 5 pull requests from others open in the period (#1, #2, #3, #4 and #5), alice commented on or reviewed 2 (#1 and #2), the value for alice is (2/5)*100 = 40%"
+    },
+    "numericExpression": "(MT_COUNT_HIST_GQL_GITHUB_REVIEWABLE_PULL_REQUESTS_COMMENTED_OR_REVIEWED_BY_MEMBER/MT_COUNT_HIST_GQL_GITHUB_REVIEWABLE_PULL_REQUESTS_NOT_AUTHORED_BY_MEMBER*100)",
+    "comparator": null,
+    "threshold": null,
+    "window": null,
+    "metrics": [
+        {
+            "metricName": "MT_COUNT_HIST_GQL_GITHUB_REVIEWABLE_PULL_REQUESTS_COMMENTED_OR_REVIEWED_BY_MEMBER",
+            "info": {
+                "title": "Count of Reviewable Pull Requests Commented or Reviewed per Member",
+                "description": "Number of pull requests not authored by each member, open at some point in the period, that the member commented on or reviewed with text in the period.",
+                "example": "With a weekly window, if username is \"alice\", from #1 (by bob, commented by alice this week), #2 (by carol, reviewed with text by alice this week), #3 (by bob, approved by alice without text), #4 (by bob, commented by alice last week) and #5 (by alice, commented by alice) the event returns #1 and #2, so the value is 2"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_HIST_GQL_GITHUB_REVIEWABLE_PULL_REQUESTS_COMMENTED_OR_REVIEWED_BY_MEMBER",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_HIST_GQL_GITHUB_PULL_REQUESTS",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        },
+        {
+            "metricName": "MT_COUNT_HIST_GQL_GITHUB_REVIEWABLE_PULL_REQUESTS_NOT_AUTHORED_BY_MEMBER",
+            "info": {
+                "title": "Count of Reviewable Pull Requests Not Authored per Member",
+                "description": "Number of pull requests not authored by each member that were open at some point in the period.",
+                "example": "With a weekly window, if username is \"alice\", from #1 and #2 (by bob, open), #3 (by carol, merged this week), #4 (by bob, merged last week) and #5 (by alice, open) the event returns #1, #2 and #3, so the value is 3"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_HIST_GQL_GITHUB_REVIEWABLE_PULL_REQUESTS_NOT_AUTHORED_BY_MEMBER",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_HIST_GQL_GITHUB_PULL_REQUESTS",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        }
+    ]
+}

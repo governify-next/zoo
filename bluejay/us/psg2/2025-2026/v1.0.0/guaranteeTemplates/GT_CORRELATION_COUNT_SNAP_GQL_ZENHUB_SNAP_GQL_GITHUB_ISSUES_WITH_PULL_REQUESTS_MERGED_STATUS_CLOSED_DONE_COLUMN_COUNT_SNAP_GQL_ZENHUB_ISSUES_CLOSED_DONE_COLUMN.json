@@ -1,0 +1,66 @@
+{
+    "name": "GT_CORRELATION_COUNT_SNAP_GQL_ZENHUB_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_CLOSED_DONE_COLUMN_COUNT_SNAP_GQL_ZENHUB_ISSUES_CLOSED_DONE_COLUMN",
+    "info": {
+        "title": "Percentage of Closed and Done Issues with Merged Pull Requests by Team",
+        "description": "When an issue is moved to Closed or Done, the Pull Request associated to the issue must be merged.",
+        "example": "If, of the 4 Closed or Done issues (#1, #2, #3 and #4), 3 have a merged pull request (#1, #2 and #3), the value is (3/4)*100 = 75%"
+    },
+    "numericExpression": "(MT_COUNT_SNAP_GQL_ZENHUB_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_CLOSED_DONE_COLUMN/MT_COUNT_SNAP_GQL_ZENHUB_ISSUES_CLOSED_DONE_COLUMN*100)",
+    "comparator": null,
+    "threshold": null,
+    "window": null,
+    "metrics": [
+        {
+            "metricName": "MT_COUNT_SNAP_GQL_ZENHUB_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_CLOSED_DONE_COLUMN",
+            "info": {
+                "title": "Count of Closed and Done Issues with Merged Pull Requests",
+                "description": "Number of issues in Closed or Done that have at least one merged pull request.",
+                "example": "If columns is [\"Closed\", \"Done\"] and status is \"MERGED\", from #1 (Closed, merged PR), #2 and #3 (Done, merged PR), #4 (Done, open PR) and #5 (In Review, merged PR) the event returns #1, #2 and #3, so the value is 3"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_SNAP_GQL_ZENHUB_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_BY_STATUS_BY_COLUMN_CREATED_AFTER_DATE",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_SNAP_GQL_ZENHUB_ISSUES",
+                            "fetcherConfig": null
+                        },
+                        {
+                            "fetcherId": "FT_SNAP_GQL_GITHUB_ISSUES",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        },
+        {
+            "metricName": "MT_COUNT_SNAP_GQL_ZENHUB_ISSUES_CLOSED_DONE_COLUMN",
+            "info": {
+                "title": "Count of Closed and Done Issues",
+                "description": "Number of issues in Closed or Done.",
+                "example": "If columns is [\"Closed\", \"Done\"], from #1 and #2 (Closed, alice), #3 and #4 (Done, bob) and #5 (In Review, alice) the event returns #1, #2, #3 and #4, so the value is 4"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_SNAP_GQL_ZENHUB_ISSUES_BY_COLUMN_CREATED_AFTER_DATE_ASSIGNED_TO_MEMBER",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_SNAP_GQL_ZENHUB_ISSUES",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+{
+    "name": "GT_CORRELATION_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_OPEN_STATUS_IN_REVIEW_COLUMN_TASK_TYPE_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_REVIEW_COLUMN_TASK_TYPE",
+    "info": {
+        "title": "Percentage of In Review Task Issues with Open Pull Requests by Team",
+        "description": "When an issue with the \"Task\" type is moved to In Review, a Pull Request associated with that issue must be created.",
+        "example": "If, of the 4 In Review issues with the \"Task\" type (#1, #2, #3 and #4), 2 have an open pull request (#1 and #2), the value is (2/4)*100 = 50%"
+    },
+    "numericExpression": "(MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_OPEN_STATUS_IN_REVIEW_COLUMN_TASK_TYPE/MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_REVIEW_COLUMN_TASK_TYPE*100)",
+    "comparator": null,
+    "threshold": null,
+    "window": null,
+    "metrics": [
+        {
+            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_OPEN_STATUS_IN_REVIEW_COLUMN_TASK_TYPE",
+            "info": {
+                "title": "Count of In Review Task Issues with Open Pull Requests",
+                "description": "Number of issues with the \"Task\" type in In Review that have at least one open pull request.",
+                "example": "If columns is [\"In Review\"], status is \"OPEN\" and type is \"Task\", from #1 and #2 (In Review, Task, open PR), #3 and #4 (In Review, Task, merged PR), #5 (In Review, Bug, open PR) and #6 (Done, Task, open PR) the event returns #1 and #2, so the value is 2"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_BY_STATUS_BY_COLUMN_BY_TYPE",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_SNAP_GQL_GITHUB_PROJECTV2_ITEMS",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        },
+        {
+            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_REVIEW_COLUMN_TASK_TYPE",
+            "info": {
+                "title": "Count of In Review Task Issues",
+                "description": "Number of issues with the \"Task\" type in In Review.",
+                "example": "If columns is [\"In Review\"] and type is \"Task\", from #1 and #2 (In Review, Task, alice), #3 and #4 (In Review, Task, bob), #5 (In Review, Bug, alice) and #6 (Done, Task, alice) the event returns #1, #2, #3 and #4, so the value is 4"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_BY_COLUMN_ASSIGNED_TO_MEMBERS_BY_TYPE",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_SNAP_GQL_GITHUB_PROJECTV2_ITEMS",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        }
+    ]
+}

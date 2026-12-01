@@ -1,0 +1,62 @@
+{
+    "name": "GT_CORRELATION_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_DIFFERENT_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE",
+    "info": {
+        "title": "Percentage of In Progress Task Issues with Different Branches by Team",
+        "description": "Each issue with the \"Task\" type in In Progress must have a different branch associated with it.",
+        "example": "If, of the 4 In Progress issues with the \"Task\" type (#1, #2, #3 and #4), 2 link a branch not linked by a previous issue (#1 and #3), the value is (2/4)*100 = 50%"
+    },
+    "numericExpression": "(MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_DIFFERENT_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE/MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE*100)",
+    "comparator": null,
+    "threshold": null,
+    "window": null,
+    "metrics": [
+        {
+            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_DIFFERENT_BRANCHES_IN_PROGRESS_COLUMN_TASK_TYPE",
+            "info": {
+                "title": "Count of In Progress Task Issues with Different Branches",
+                "description": "Number of issues with the \"Task\" type in In Progress that link at least one branch not already linked by a previous issue.",
+                "example": "If columns is [\"In Progress\"] and type is \"Task\", from #1 (In Progress, Task, feat/a), #2 (In Progress, Task, feat/a), #3 (In Progress, Task, feat/b and feat/c), #4 (In Progress, Task, no branch), #5 (In Progress, Bug, feat/d) and #6 (Done, Task, feat/e) the event returns #1 and #3, so the value is 2"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_WITH_DIFFERENT_BRANCHES_BY_COLUMN_BY_TYPE",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_SNAP_GQL_GITHUB_PROJECTV2_ITEMS",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        },
+        {
+            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_IN_PROGRESS_COLUMN_TASK_TYPE",
+            "info": {
+                "title": "Count of In Progress Task Issues",
+                "description": "Number of issues with the \"Task\" type in In Progress.",
+                "example": "If columns is [\"In Progress\"] and type is \"Task\", from #1 and #2 (In Progress, Task, alice), #3 and #4 (In Progress, Task, bob), #5 (In Progress, Bug, alice) and #6 (Done, Task, alice) the event returns #1, #2, #3 and #4, so the value is 4"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_BY_COLUMN_ASSIGNED_TO_MEMBERS_BY_TYPE",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_SNAP_GQL_GITHUB_PROJECTV2_ITEMS",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        }
+    ]
+}

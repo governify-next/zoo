@@ -1,0 +1,62 @@
+{
+    "name": "GT_CORRELATION_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_DONE_COLUMN_TASK_TYPE_COUNT_SNAP_GQL_GITHUB_ISSUES_DONE_COLUMN_TASK_TYPE",
+    "info": {
+        "title": "Percentage of Done Task Issues with Merged Pull Requests by Team",
+        "description": "When an issue with the \"Task\" type is moved to Done, the Pull Request associated to the issue must be merged.",
+        "example": "If, of the 4 Done issues with the \"Task\" type (#1, #2, #3 and #4), 3 have a merged pull request (#1, #2 and #3), the value is (3/4)*100 = 75%"
+    },
+    "numericExpression": "(MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_DONE_COLUMN_TASK_TYPE/MT_COUNT_SNAP_GQL_GITHUB_ISSUES_DONE_COLUMN_TASK_TYPE*100)",
+    "comparator": null,
+    "threshold": null,
+    "window": null,
+    "metrics": [
+        {
+            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_MERGED_STATUS_DONE_COLUMN_TASK_TYPE",
+            "info": {
+                "title": "Count of Done Task Issues with Merged Pull Requests",
+                "description": "Number of issues with the \"Task\" type in Done that have at least one merged pull request.",
+                "example": "If columns is [\"Done\"], status is \"MERGED\" and type is \"Task\", from #1, #2 and #3 (Done, Task, merged PR), #4 (Done, Task, open PR), #5 (Done, Bug, merged PR) and #6 (In Review, Task, merged PR) the event returns #1, #2 and #3, so the value is 3"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_WITH_PULL_REQUESTS_BY_STATUS_BY_COLUMN_BY_TYPE",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_SNAP_GQL_GITHUB_PROJECTV2_ITEMS",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        },
+        {
+            "metricName": "MT_COUNT_SNAP_GQL_GITHUB_ISSUES_DONE_COLUMN_TASK_TYPE",
+            "info": {
+                "title": "Count of Done Task Issues",
+                "description": "Number of issues with the \"Task\" type in Done.",
+                "example": "If columns is [\"Done\"] and type is \"Task\", from #1 and #2 (Done, Task, alice), #3 and #4 (Done, Task, bob), #5 (Done, Bug, alice) and #6 (In Review, Task, alice) the event returns #1, #2, #3 and #4, so the value is 4"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_SNAP_GQL_GITHUB_ISSUES_BY_COLUMN_ASSIGNED_TO_MEMBERS_BY_TYPE",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_SNAP_GQL_GITHUB_PROJECTV2_ITEMS",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        }
+    ]
+}

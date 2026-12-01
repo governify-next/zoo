@@ -1,0 +1,38 @@
+{
+    "name": "GT_NUMBER_COUNT_HIST_GQL_GITLAB_OPENED_MERGE_REQUESTS_AUTHORED_BY_MEMBER",
+    "info": {
+        "title": "Number of Opened Merge Requests Authored per Member",
+        "description": "Number of merge requests opened by each member.",
+        "example": "If alice opened 2 merge requests in the period (!1 and !2), the value is 2"
+    },
+    "numericExpression": "MT_COUNT_HIST_GQL_GITLAB_OPENED_MERGE_REQUESTS_AUTHORED_BY_MEMBER",
+    "comparator": null,
+    "threshold": null,
+    "window": null,
+    "metrics": [
+        {
+            "metricName": "MT_COUNT_HIST_GQL_GITLAB_OPENED_MERGE_REQUESTS_AUTHORED_BY_MEMBER",
+            "info": {
+                "title": "Count of Opened Merge Requests Authored per Member",
+                "description": "Number of merge requests opened by each member in the period.",
+                "example": "With a weekly window, if username is \"alice\", from !1 (opened by alice this week, already merged), !2 (opened by alice this week), !3 (opened by alice last week) and !4 (opened by bob this week) the event returns !1 and !2, so the value is 2"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_HIST_GQL_GITLAB_OPENED_MERGE_REQUESTS_AUTHORED_BY_MEMBER",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_HIST_GQL_GITLAB_MERGE_REQUESTS",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        }
+    ]
+}

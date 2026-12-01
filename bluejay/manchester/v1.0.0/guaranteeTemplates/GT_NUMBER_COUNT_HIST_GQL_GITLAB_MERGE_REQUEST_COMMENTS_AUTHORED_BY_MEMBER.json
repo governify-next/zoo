@@ -1,0 +1,38 @@
+{
+    "name": "GT_NUMBER_COUNT_HIST_GQL_GITLAB_MERGE_REQUEST_COMMENTS_AUTHORED_BY_MEMBER",
+    "info": {
+        "title": "Number of Merge Request Comments Authored per Member",
+        "description": "Number of comments posted on merge requests by each member. Count by comment submission date and attribute to the comment author. Exclude system-generated notes.",
+        "example": "If alice posted 3 comments on merge requests in the period (2 on !1 and 1 on !2), the value is 3"
+    },
+    "numericExpression": "MT_COUNT_HIST_GQL_GITLAB_MERGE_REQUEST_COMMENTS_AUTHORED_BY_MEMBER",
+    "comparator": null,
+    "threshold": null,
+    "window": null,
+    "metrics": [
+        {
+            "metricName": "MT_COUNT_HIST_GQL_GITLAB_MERGE_REQUEST_COMMENTS_AUTHORED_BY_MEMBER",
+            "info": {
+                "title": "Count of Merge Request Comments Authored per Member",
+                "description": "Number of comments posted by each member on merge requests in the period.",
+                "example": "With a weekly window, if username is \"alice\" and this week she posted 2 comments on !1 and 1 on !2 while bob posted 1 on !1, the event returns her 3 comments, so the value is 3"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_HIST_GQL_GITLAB_MERGE_REQUEST_COMMENTS_AUTHORED_BY_MEMBER",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_HIST_GQL_GITLAB_MERGE_REQUESTS",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        }
+    ]
+}

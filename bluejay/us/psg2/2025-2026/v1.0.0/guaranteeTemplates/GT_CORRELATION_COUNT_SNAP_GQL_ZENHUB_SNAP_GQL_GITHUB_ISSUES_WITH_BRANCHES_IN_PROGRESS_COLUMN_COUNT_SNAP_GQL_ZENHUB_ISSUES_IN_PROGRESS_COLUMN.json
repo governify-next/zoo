@@ -1,0 +1,66 @@
+{
+    "name": "GT_CORRELATION_COUNT_SNAP_GQL_ZENHUB_SNAP_GQL_GITHUB_ISSUES_WITH_BRANCHES_IN_PROGRESS_COLUMN_COUNT_SNAP_GQL_ZENHUB_ISSUES_IN_PROGRESS_COLUMN",
+    "info": {
+        "title": "Percentage of In Progress Issues with Branches by Team",
+        "description": "When an issue is moved to In Progress, a branch associated to this issue must be created.",
+        "example": "If, of the 4 In Progress issues (#1, #2, #3 and #4), 3 have an associated branch (#1, #2 and #3), the value is (3/4)*100 = 75%"
+    },
+    "numericExpression": "(MT_COUNT_SNAP_GQL_ZENHUB_SNAP_GQL_GITHUB_ISSUES_WITH_BRANCHES_IN_PROGRESS_COLUMN/MT_COUNT_SNAP_GQL_ZENHUB_ISSUES_IN_PROGRESS_COLUMN*100)",
+    "comparator": null,
+    "threshold": null,
+    "window": null,
+    "metrics": [
+        {
+            "metricName": "MT_COUNT_SNAP_GQL_ZENHUB_SNAP_GQL_GITHUB_ISSUES_WITH_BRANCHES_IN_PROGRESS_COLUMN",
+            "info": {
+                "title": "Count of In Progress Issues with Branches",
+                "description": "Number of issues in In Progress that have at least one associated branch.",
+                "example": "If columns is [\"In Progress\"], from #1, #2 and #3 (In Progress, with branch), #4 (In Progress, no branch) and #5 (Done, with branch) the event returns #1, #2 and #3, so the value is 3"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_SNAP_GQL_ZENHUB_SNAP_GQL_GITHUB_ISSUES_WITH_BRANCHES_BY_COLUMN",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_SNAP_GQL_ZENHUB_ISSUES",
+                            "fetcherConfig": null
+                        },
+                        {
+                            "fetcherId": "FT_SNAP_GQL_GITHUB_ISSUES",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        },
+        {
+            "metricName": "MT_COUNT_SNAP_GQL_ZENHUB_ISSUES_IN_PROGRESS_COLUMN",
+            "info": {
+                "title": "Count of In Progress Issues",
+                "description": "Number of issues in In Progress.",
+                "example": "If columns is [\"In Progress\"], from #1 and #2 (In Progress, alice), #3 and #4 (In Progress, bob) and #5 (Done, alice) the event returns #1, #2, #3 and #4, so the value is 4"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_SNAP_GQL_ZENHUB_ISSUES_BY_COLUMN_CREATED_AFTER_DATE_ASSIGNED_TO_MEMBER",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_SNAP_GQL_ZENHUB_ISSUES",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        }
+    ]
+}

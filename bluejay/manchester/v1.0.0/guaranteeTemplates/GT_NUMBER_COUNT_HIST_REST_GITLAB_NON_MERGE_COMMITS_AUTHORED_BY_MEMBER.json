@@ -1,0 +1,38 @@
+{
+    "name": "GT_NUMBER_COUNT_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",
+    "info": {
+        "title": "Number of Non-Merge Commits Authored per Member",
+        "description": "Number of contribution (non-merge) commits authored by each member.",
+        "example": "If alice authored 2 non-merge commits in the period (A and B), the value is 2"
+    },
+    "numericExpression": "MT_COUNT_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",
+    "comparator": null,
+    "threshold": null,
+    "window": null,
+    "metrics": [
+        {
+            "metricName": "MT_COUNT_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",
+            "info": {
+                "title": "Count of Non-Merge Commits Authored per Member",
+                "description": "Number of commits authored by each member in the period, excluding merge commits.",
+                "example": "With a weekly window, if username is \"alice\", from A and B (by alice this week), C (merge commit by alice this week) and D (by bob this week) the event returns A and B, so the value is 2"
+            },
+            "metricConfig": {
+                "event": {
+                    "eventId": "EV_HIST_REST_GITLAB_NON_MERGE_COMMITS_AUTHORED_BY_MEMBER",
+                    "fetcherConfigs": [
+                        {
+                            "fetcherId": "FT_HIST_REST_GITLAB_COMMITS",
+                            "fetcherConfig": null
+                        }
+                    ],
+                    "processConfig": null
+                },
+                "aggregation": {
+                    "aggregatorType": "count",
+                    "aggregatorConfig": {}
+                }
+            }
+        }
+    ]
+}
