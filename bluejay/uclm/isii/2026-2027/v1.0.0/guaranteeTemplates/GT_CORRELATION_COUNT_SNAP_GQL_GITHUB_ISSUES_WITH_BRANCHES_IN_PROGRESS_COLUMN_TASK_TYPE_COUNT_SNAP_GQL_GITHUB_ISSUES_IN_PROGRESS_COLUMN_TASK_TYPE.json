@@ -26,7 +26,10 @@
                             "fetcherConfig": null
                         }
                     ],
-                    "processConfig": null
+                    "processConfig": {
+                        "columns": ["In Progress"],
+                        "type": "Task"
+                    }
                 },
                 "aggregation": {
                     "aggregatorType": "count",
@@ -50,7 +53,10 @@
                             "fetcherConfig": null
                         }
                     ],
-                    "processConfig": null
+                    "processConfig": {
+                        "columns": ["In Progress"],
+                        "type": "Task"
+                    }
                 },
                 "aggregation": {
                     "aggregatorType": "count",

@@ -26,7 +26,10 @@
                             "fetcherConfig": null
                         }
                     ],
-                    "processConfig": null
+                    "processConfig": {
+                        "columns": ["Done"],
+                        "type": "Task"
+                    }
                 },
                 "aggregation": {
                     "aggregatorType": "count",
