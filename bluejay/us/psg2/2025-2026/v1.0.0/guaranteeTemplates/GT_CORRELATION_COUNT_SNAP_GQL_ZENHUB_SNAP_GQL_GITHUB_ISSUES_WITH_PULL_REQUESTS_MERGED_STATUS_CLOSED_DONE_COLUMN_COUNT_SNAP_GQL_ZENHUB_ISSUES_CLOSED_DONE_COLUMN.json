@@ -30,7 +30,10 @@
                             "fetcherConfig": null
                         }
                     ],
-                    "processConfig": null
+                    "processConfig": {
+                        "columns": ["Closed", "Done"],
+                        "status": "MERGED"
+                    }
                 },
                 "aggregation": {
                     "aggregatorType": "count",
@@ -54,7 +57,9 @@
                             "fetcherConfig": null
                         }
                     ],
-                    "processConfig": null
+                    "processConfig": {
+                        "columns": ["Closed", "Done"]
+                    }
                 },
                 "aggregation": {
                     "aggregatorType": "count",

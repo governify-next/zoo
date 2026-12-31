@@ -30,7 +30,10 @@
                             "fetcherConfig": null
                         }
                     ],
-                    "processConfig": null
+                    "processConfig": {
+                        "columns": ["In Review"],
+                        "status": "OPEN"
+                    }
                 },
                 "aggregation": {
                     "aggregatorType": "count",
@@ -54,7 +57,9 @@
                             "fetcherConfig": null
                         }
                     ],
-                    "processConfig": null
+                    "processConfig": {
+                        "columns": ["In Review"]
+                    }
                 },
                 "aggregation": {
                     "aggregatorType": "count",

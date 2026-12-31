@@ -30,7 +30,9 @@
                             "fetcherConfig": null
                         }
                     ],
-                    "processConfig": null
+                    "processConfig": {
+                        "columns": ["In Progress"]
+                    }
                 },
                 "aggregation": {
                     "aggregatorType": "count",
@@ -54,7 +56,9 @@
                             "fetcherConfig": null
                         }
                     ],
-                    "processConfig": null
+                    "processConfig": {
+                        "columns": ["In Progress"]
+                    }
                 },
                 "aggregation": {
                     "aggregatorType": "count",
